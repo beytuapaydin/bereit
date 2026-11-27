@@ -1,0 +1,241 @@
+BEREIT v163 TEST – 229 PASS checks (61 visual evidence, 57 Praxis, 51 cards, 60 learning). Chromium, 320/390/430 px, simulated storage. Remote image failure intentionally mocked; remote delivery and actual device/PWA/offline/storage not tested. Legacy tests expecting AI photos or historical figures need update. Full older regression suite not run.
+
+v163-test.log
+PASS registry / cache policy
+PASS 320 dark 17 devices retained
+PASS 320 dark 17 offline schematics
+PASS 320 dark 7 real photo source records
+PASS 320 dark no automatic external photo request
+PASS 320 dark device no horizontal overflow
+PASS 320 dark device category filter retained
+PASS 320 dark device search retained
+PASS 320 dark device search reset
+PASS 320 dark device detail source card
+PASS 320 dark opt-in fetch requested
+PASS 320 dark failed online photos preserve offline schematics
+PASS 320 dark 18 knot cards
+PASS 320 dark 4 knot sources
+PASS 320 dark 14 clearly missing references
+PASS 320 dark knot no horizontal overflow
+PASS 320 dark existing lesson opens
+PASS 320 dark practice screen retained
+PASS 320 dark AI category thumbnails removed
+PASS 320 dark 6 tabs retained
+PASS 320 dark no JavaScript errors
+PASS 390 dark 17 devices retained
+PASS 390 dark 17 offline schematics
+PASS 390 dark 7 real photo source records
+PASS 390 dark no automatic external photo request
+PASS 390 dark device no horizontal overflow
+PASS 390 dark device category filter retained
+PASS 390 dark device search retained
+PASS 390 dark device search reset
+PASS 390 dark device detail source card
+PASS 390 dark opt-in fetch requested
+PASS 390 dark failed online photos preserve offline schematics
+PASS 390 dark 18 knot cards
+PASS 390 dark 4 knot sources
+PASS 390 dark 14 clearly missing references
+PASS 390 dark knot no horizontal overflow
+PASS 390 dark existing lesson opens
+PASS 390 dark practice screen retained
+PASS 390 dark AI category thumbnails removed
+PASS 390 dark 6 tabs retained
+PASS 390 dark no JavaScript errors
+PASS 430 light 17 devices retained
+PASS 430 light 17 offline schematics
+PASS 430 light 7 real photo source records
+PASS 430 light no automatic external photo request
+PASS 430 light device no horizontal overflow
+PASS 430 light device category filter retained
+PASS 430 light device search retained
+PASS 430 light device search reset
+PASS 430 light device detail source card
+PASS 430 light opt-in fetch requested
+PASS 430 light failed online photos preserve offline schematics
+PASS 430 light 18 knot cards
+PASS 430 light 4 knot sources
+PASS 430 light 14 clearly missing references
+PASS 430 light knot no horizontal overflow
+PASS 430 light existing lesson opens
+PASS 430 light practice screen retained
+PASS 430 light AI category thumbnails removed
+PASS 430 light 6 tabs retained
+PASS 430 light no JavaScript errors
+
+
+v163-praxis.log
+PASS 320 dark six visual quick links
+PASS 320 dark six tabs
+PASS 320 dark home no overflow
+PASS 320 dark practice default
+PASS 320 dark 62 tasks retained
+PASS 320 dark 268 theory questions
+PASS 320 dark practice no overflow
+PASS 320 dark search finds matching tasks
+PASS 320 dark search empty state
+PASS 320 dark initial completed filter empty
+PASS 320 dark next task opens original task
+PASS 320 dark original criteria retained
+PASS 320 dark theory tab
+PASS 320 dark four theory modes
+PASS 320 dark ten topics
+PASS 320 dark original quiz starts
+PASS 320 dark random ten questions
+PASS 320 dark youth mode remains
+PASS 320 dark no page errors
+PASS 390 dark six visual quick links
+PASS 390 dark six tabs
+PASS 390 dark home no overflow
+PASS 390 dark practice default
+PASS 390 dark 62 tasks retained
+PASS 390 dark 268 theory questions
+PASS 390 dark practice no overflow
+PASS 390 dark search finds matching tasks
+PASS 390 dark search empty state
+PASS 390 dark initial completed filter empty
+PASS 390 dark next task opens original task
+PASS 390 dark original criteria retained
+PASS 390 dark theory tab
+PASS 390 dark four theory modes
+PASS 390 dark ten topics
+PASS 390 dark original quiz starts
+PASS 390 dark random ten questions
+PASS 390 dark youth mode remains
+PASS 390 dark no page errors
+PASS 430 light six visual quick links
+PASS 430 light six tabs
+PASS 430 light home no overflow
+PASS 430 light practice default
+PASS 430 light 62 tasks retained
+PASS 430 light 268 theory questions
+PASS 430 light practice no overflow
+PASS 430 light search finds matching tasks
+PASS 430 light search empty state
+PASS 430 light initial completed filter empty
+PASS 430 light next task opens original task
+PASS 430 light original criteria retained
+PASS 430 light theory tab
+PASS 430 light four theory modes
+PASS 430 light ten topics
+PASS 430 light original quiz starts
+PASS 430 light random ten questions
+PASS 430 light youth mode remains
+PASS 430 light no page errors
+
+
+v163-cards.log
+PASS 320 dark six unique home visuals decoded
+PASS 320 dark home no horizontal overflow
+PASS 320 dark six tabs preserved
+PASS 320 dark equipment route works
+PASS 320 dark practice route works
+PASS 320 dark seven distinct network visuals decoded
+PASS 320 dark no reused images across thirteen cards
+PASS 320 dark network no horizontal overflow
+PASS 320 dark all planned labels preserved
+PASS 320 dark detail route and cover memory
+PASS 320 dark detail route and cover prevent
+PASS 320 dark detail route and cover readiness
+PASS 320 dark detail route and cover simulator
+PASS 320 dark detail route and cover connect
+PASS 320 dark detail route and cover field
+PASS 320 dark detail route and cover human
+PASS 320 dark no JS errors
+PASS 390 dark six unique home visuals decoded
+PASS 390 dark home no horizontal overflow
+PASS 390 dark six tabs preserved
+PASS 390 dark equipment route works
+PASS 390 dark practice route works
+PASS 390 dark seven distinct network visuals decoded
+PASS 390 dark no reused images across thirteen cards
+PASS 390 dark network no horizontal overflow
+PASS 390 dark all planned labels preserved
+PASS 390 dark detail route and cover memory
+PASS 390 dark detail route and cover prevent
+PASS 390 dark detail route and cover readiness
+PASS 390 dark detail route and cover simulator
+PASS 390 dark detail route and cover connect
+PASS 390 dark detail route and cover field
+PASS 390 dark detail route and cover human
+PASS 390 dark no JS errors
+PASS 430 light six unique home visuals decoded
+PASS 430 light home no horizontal overflow
+PASS 430 light six tabs preserved
+PASS 430 light equipment route works
+PASS 430 light practice route works
+PASS 430 light seven distinct network visuals decoded
+PASS 430 light no reused images across thirteen cards
+PASS 430 light network no horizontal overflow
+PASS 430 light all planned labels preserved
+PASS 430 light detail route and cover memory
+PASS 430 light detail route and cover prevent
+PASS 430 light detail route and cover readiness
+PASS 430 light detail route and cover simulator
+PASS 430 light detail route and cover connect
+PASS 430 light detail route and cover field
+PASS 430 light detail route and cover human
+PASS 430 light no JS errors
+
+
+v163-learning.log
+PASS 320/dark: six navigation buttons
+PASS 320/dark: daily recommendation and two scenarios
+PASS 320/dark: no horizontal overflow
+PASS 320/dark: briefing
+PASS 320/dark: scenario starts
+PASS 320/dark: confidence before feedback
+PASS 320/dark: feedback
+PASS 320/dark: pause/resume retains feedback
+PASS 320/dark: debrief
+PASS 320/dark: profile reflects attempted questions
+PASS 320/dark: review plan
+PASS 320/dark: seven network modules
+PASS 320/dark: module memory
+PASS 320/dark: module prevent
+PASS 320/dark: module readiness
+PASS 320/dark: module simulator
+PASS 320/dark: module connect
+PASS 320/dark: module field
+PASS 320/dark: module human
+PASS 320/dark: no JavaScript page errors
+PASS 390/dark: six navigation buttons
+PASS 390/dark: daily recommendation and two scenarios
+PASS 390/dark: no horizontal overflow
+PASS 390/dark: briefing
+PASS 390/dark: scenario starts
+PASS 390/dark: confidence before feedback
+PASS 390/dark: feedback
+PASS 390/dark: pause/resume retains feedback
+PASS 390/dark: debrief
+PASS 390/dark: profile reflects attempted questions
+PASS 390/dark: review plan
+PASS 390/dark: seven network modules
+PASS 390/dark: module memory
+PASS 390/dark: module prevent
+PASS 390/dark: module readiness
+PASS 390/dark: module simulator
+PASS 390/dark: module connect
+PASS 390/dark: module field
+PASS 390/dark: module human
+PASS 390/dark: no JavaScript page errors
+PASS 430/light: six navigation buttons
+PASS 430/light: daily recommendation and two scenarios
+PASS 430/light: no horizontal overflow
+PASS 430/light: briefing
+PASS 430/light: scenario starts
+PASS 430/light: confidence before feedback
+PASS 430/light: feedback
+PASS 430/light: pause/resume retains feedback
+PASS 430/light: debrief
+PASS 430/light: profile reflects attempted questions
+PASS 430/light: review plan
+PASS 430/light: seven network modules
+PASS 430/light: module memory
+PASS 430/light: module prevent
+PASS 430/light: module readiness
+PASS 430/light: module simulator
+PASS 430/light: module connect
+PASS 430/light: module field
+PASS 430/light: module human
+PASS 430/light: no JavaScript page errors

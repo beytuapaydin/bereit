@@ -1,0 +1,10 @@
+# BEREIT – verbindliche Bildstrategie (v163, Test)
+
+- Technische Lernbereiche Geräte, Knoten, konkrete Praxisaufgaben: echte Fotos mit dokumentierter Quelle, Urheber, Lizenz, eindeutiger Zuordnung und fachlicher Prüfung. Keine generativen Ersatzbilder für konkrete Geräte, Knotenformen oder Verfahrensschritte. Symbolbilder ausdrücklich als solche kennzeichnen; sie sind nicht als Beleg oder Anleitung freigegeben.
+- Start, Lernen-Hero, Netzwerk und fiktive Szenario-Cover: KI-Illustrationen zulässig, eindeutig als solche kennzeichnen, keine realen Ereignisse behaupten. Keine neuen KI-Bilder in v163.
+- Quellenfoto ≠ fachliche Freigabe; insbesondere THW-Varianten, Hersteller/Modell und Einsatzbedingungen sind vor fachlicher Freigabe zu prüfen.
+- 11 externe Quellenkandidaten (7 Geräte, 4 Knoten), siehe `data/image-sources-v163.json`. Quellenbeschreibung und Lizenz auf Commons geprüft; Bilddateien nicht heruntergeladen (Netzwerk/DNS blockiert). Online-Vorschau nur nach Nutzeraktion, ohne Referrer; Ausfall zeigt Symbol/Status. Keine Garantie für tatsächliche Online-Bildlieferung. Nicht als offline verfügbare Fotos zählen.
+- 17 Geräte: vorhandene schematische SVGs als Offline-Ersatz. 18 Knoten: 4 Quellenkandidaten, 14 neutrale Platzhalter. Keine geprüfte Knotenfotografie im Paket.
+- Historische Praxis-Abbildungen: laut V153-Dokumentation THW V2.2 (12/2014), Rechte und aktuelle fachliche Gültigkeit offen. Anzeige bis Klärung ausgesetzt; Altdateien verbleiben in der ursprünglichen v162-Archivkopie, nicht im neuen Vollpaket oder Precache. Vor öffentlicher Verteilung Altdateien mit ungeklärten Rechten aus Repository/Deployment entfernen oder Freigabe einholen; Git-Historie separat berücksichtigen.
+- Bestehende 2D/3D-Lerninhalte unverändert, nicht neu validiert; bekannte offene Prüfungen siehe KNOTENLAB_ERWEITERUNG_v153.md. Keine neuen technischen Aussagen, kein Ersatz für Ausbildung.
+- Nächster Schritt: zugelassene Originalfotos selbst aufnehmen (Gerätemodell, Knotenvariante, Perspektive, Ausbilderprüfung), als lokale WebP speichern, SHA-256 und Lizenznachweis erfassen, dann offline veröffentlichen. Kein Foto ohne Nachweis als echt ausgeben.
