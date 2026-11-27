@@ -763,6 +763,21 @@ html[lang="en"] .bwmsg.warn::before{content:"Note · "}
 #homeH .qx button:focus-visible,.v161-netcard:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 @media(max-width:350px){.v161-netbody{padding:9px 8px}.v158-netgrid .v161-netbody small,#homeH .qx button>span{font-size:12px}}
 </style>
+<style id="v162-device-cards">
+#devices .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+#devices .grid .big[data-dev]{padding:0 0 11px;gap:4px;min-width:0;min-height:0;overflow:hidden;border-radius:15px;align-items:stretch;text-align:left}
+#devices .grid .big[data-dev][hidden]{display:none}
+#devices .grid .big[data-dev] .v162-cover{display:block;width:100%;height:auto;aspect-ratio:2.65;object-fit:cover;object-position:center;margin:0 0 5px;background:var(--sf);flex:none}
+#devices .grid .big[data-dev="pm"] .v162-cover{object-position:center 10%}
+#devices .grid .big[data-dev] .v162-fallback{object-fit:contain;padding:6px;box-sizing:border-box;background:#0F2A2D}
+#devices .grid .big[data-dev] b{font-size:clamp(15px,4vw,18px);line-height:1.22;padding:0 10px;overflow-wrap:anywhere;hyphens:auto}
+#devices .grid .big[data-dev] .mut{font-size:13px;line-height:1.25;padding:0 10px;overflow-wrap:anywhere}
+#devices .grid .big[data-dev]:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+#devices #dcf{display:flex;flex-wrap:wrap;overflow:visible;gap:6px;margin-bottom:4px;padding-bottom:0}
+#devices #dcf .pill{min-height:44px;flex:0 0 auto;padding-inline:12px}
+.v162-imgnote{font-size:12px;color:var(--mut);line-height:1.35;margin:7px 0 10px}
+@media(max-width:350px){#devices .grid{gap:8px}#devices .grid .big[data-dev] b,#devices .grid .big[data-dev] .mut{padding-inline:8px}#devices .grid .big[data-dev] b{font-size:15px}}
+</style>
 </head>
 <body data-mode="">
 <div class="app">
@@ -944,6 +959,7 @@ html[lang="en"] .bwmsg.warn::before{content:"Note · "}
   <p class="mut">Wähle ein Gerät.</p>
   <input type="search" id="dq" placeholder="Gerät suchen …" aria-label="Gerät suchen" autocomplete="off" style="width:100%;min-height:48px;margin:0 0 8px;padding:0 14px;font-size:16px;border:1.5px solid var(--line);border-radius:14px;background:var(--sf);color:inherit;box-sizing:border-box">
   <div class="chips" id="dcf" role="group" aria-label="Kategorie"><button class="pill" aria-pressed="true" data-dcf="all">Alle</button><button class="pill" aria-pressed="false" data-dcf="cut">Schneiden</button><button class="pill" aria-pressed="false" data-dcf="lift">Heben</button><button class="pill" aria-pressed="false" data-dcf="water">Wasser</button><button class="pill" aria-pressed="false" data-dcf="power">Strom &amp; Licht</button><button class="pill" aria-pressed="false" data-dcf="other">Weitere</button></div>
+  <p class="v162-imgnote" data-noen="1" id="v162-devnote">KI-Illustrationen · keine Fotos der tatsächlichen Geräte</p>
   <div class="grid">
     <button class="big" data-open="device" data-dev="saege"><b>Motorsäge</b><span class="mut">Chainsaw</span></button>
     <button class="big" data-open="device" data-dev="strom"><b>Stromerzeuger</b><span class="mut">Generator</span></button>
@@ -4133,8 +4149,9 @@ document.addEventListener("click",function(e){var b=e.target.closest&&e.target.c
 /*DEV-JS*/
 (function(){var M={"saege": "motorsaege", "strom": "stromerzeuger", "leiter": "steckleiter", "trenn": "trennschleifer", "bohr": "schlagbohrmaschine", "mtrenn": "motortrennschleifer", "saebel": "saebelsaege", "zug": "zuggeraet", "hebe": "hebekissen", "press": "hebe_pressgeraet", "brech": "brechstange", "heber": "heber_und_winde", "weste": "rettungsweste", "tauch": "tauchpumpe_strahlrohr", "sand": "sandsaecke", "hyd": "rettungsschere", "pm": "leuchtballon"},ALT={"saege": "Technische Illustration: Motorsäge", "strom": "Technische Illustration: Stromerzeuger", "leiter": "Technische Illustration: Steckleiter", "trenn": "Technische Illustration: Trennschleifer", "bohr": "Technische Illustration: Schlagbohrmaschine", "mtrenn": "Technische Illustration: Motortrennschleifer", "saebel": "Technische Illustration: Säbelsäge", "zug": "Technische Illustration: Zuggerät", "hebe": "Technische Illustration: Hebekissen", "press": "Technische Illustration: Hebe-/Pressgerät", "brech": "Technische Illustration: Brechstange", "heber": "Technische Illustration: Heber und Winde", "weste": "Technische Illustration: Rettungsweste", "tauch": "Technische Illustration: Tauchpumpe, Strahlrohr", "sand": "Technische Illustration: Sandsäcke", "hyd": "Technische Illustration: Rettungsschere", "pm": "Technische Illustration: Leuchtballon"};
 function src(k){return "./img/dev/"+M[k]+".svg"}
-function cards(){Array.prototype.forEach.call(document.querySelectorAll('#devices .grid .big[data-dev]'),function(b){var k=b.getAttribute("data-dev");if(!M[k]||b.querySelector(".dic"))return;var i=document.createElement("img");i.className="dic";i.src=src(k);i.alt="";i.width=52;i.height=52;i.decoding="async";b.insertBefore(i,b.firstChild)})}
+function cards(){Array.prototype.forEach.call(document.querySelectorAll('#devices .grid .big[data-dev]'),function(b){var k=b.getAttribute("data-dev");if(!M[k]||b.querySelector(".v162-cover"))return;var i=document.createElement("img");i.className="v162-cover";i.alt="";i.width=400;i.height=140;i.decoding="async";i.addEventListener("error",function(){if(i.classList.contains("v162-fallback"))return;i.classList.add("v162-fallback");i.src=src(k)});i.src="./img/dev-cover/"+k+".webp";b.insertBefore(i,b.firstChild)})}
 cards();
+var note=document.getElementById("v162-devnote");if(note&&typeof LANG!=="undefined"&&LANG==="en")note.textContent="AI illustrations · not photos of the actual equipment";
 if(typeof dRender==="function"){var _dr=dRender;dRender=function(k){_dr.apply(this,arguments);var h=document.getElementById("dhero"),d=h&&h.querySelector(".dimg");if(!d||!M[k])return;d.className="dimg dev";d.innerHTML='<img class="dic" src="'+src(k)+'" width="136" height="136" alt="'+ALT[k]+'"><small>Illustration, kein Foto und nicht fachlich geprüft</small>'}}})();
 /*/DEV-JS*/
 </script><!--/DEV-JS-->

@@ -1,10 +1,10 @@
 {
-  "version": "v161",
-  "build": "v161-visual-cards",
-  "base": "v160",
+  "version": "v162",
+  "build": "v162-device-cards",
+  "base": "v161",
   "type": "Testbuild, Prototyp",
   "date": "2026-11-27",
-  "cache": "bereit-v161-visual-cards",
-  "supersedes": "v160",
+  "cache": "bereit-v162-device-cards",
+  "supersedes": "v161",
   "funkrufnamen": "Historische Referenz (Stand 19.08.2024), Foto-Transkription, nicht fachlich gegengeprüft; Daten: data/funkrufnamen-ofra.json"
 }
