@@ -1,10 +1,10 @@
 {
- "version": "v153",
- "build": "v153-praxis-bilder",
- "base": "v152",
- "type": "Testbuild, Prototyp",
- "date": "2026-11-20",
- "cache": "bereit-v153-praxis",
- "supersedes": "v152",
- "funkrufnamen": "Historische Referenz (Stand 19.08.2024), Foto-Transkription, nicht fachlich gegengeprüft; Daten: data/funkrufnamen-ofra.json"
+  "version": "v159",
+  "build": "v159-visual-learning",
+  "base": "v158",
+  "type": "Testbuild, Prototyp",
+  "date": "2026-11-27",
+  "cache": "bereit-v159-visual-learning",
+  "supersedes": "v158",
+  "funkrufnamen": "Historische Referenz (Stand 19.08.2024), Foto-Transkription, nicht fachlich gegengeprüft; Daten: data/funkrufnamen-ofra.json"
 }
