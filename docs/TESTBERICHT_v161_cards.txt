@@ -1,0 +1,51 @@
+PASS 320 dark six unique home visuals decoded
+PASS 320 dark home no horizontal overflow
+PASS 320 dark six tabs preserved
+PASS 320 dark equipment route works
+PASS 320 dark practice route works
+PASS 320 dark seven distinct network visuals decoded
+PASS 320 dark no reused images across thirteen cards
+PASS 320 dark network no horizontal overflow
+PASS 320 dark all planned labels preserved
+PASS 320 dark detail route and cover memory
+PASS 320 dark detail route and cover prevent
+PASS 320 dark detail route and cover readiness
+PASS 320 dark detail route and cover simulator
+PASS 320 dark detail route and cover connect
+PASS 320 dark detail route and cover field
+PASS 320 dark detail route and cover human
+PASS 320 dark no JS errors
+PASS 390 dark six unique home visuals decoded
+PASS 390 dark home no horizontal overflow
+PASS 390 dark six tabs preserved
+PASS 390 dark equipment route works
+PASS 390 dark practice route works
+PASS 390 dark seven distinct network visuals decoded
+PASS 390 dark no reused images across thirteen cards
+PASS 390 dark network no horizontal overflow
+PASS 390 dark all planned labels preserved
+PASS 390 dark detail route and cover memory
+PASS 390 dark detail route and cover prevent
+PASS 390 dark detail route and cover readiness
+PASS 390 dark detail route and cover simulator
+PASS 390 dark detail route and cover connect
+PASS 390 dark detail route and cover field
+PASS 390 dark detail route and cover human
+PASS 390 dark no JS errors
+PASS 430 light six unique home visuals decoded
+PASS 430 light home no horizontal overflow
+PASS 430 light six tabs preserved
+PASS 430 light equipment route works
+PASS 430 light practice route works
+PASS 430 light seven distinct network visuals decoded
+PASS 430 light no reused images across thirteen cards
+PASS 430 light network no horizontal overflow
+PASS 430 light all planned labels preserved
+PASS 430 light detail route and cover memory
+PASS 430 light detail route and cover prevent
+PASS 430 light detail route and cover readiness
+PASS 430 light detail route and cover simulator
+PASS 430 light detail route and cover connect
+PASS 430 light detail route and cover field
+PASS 430 light detail route and cover human
+PASS 430 light no JS errors

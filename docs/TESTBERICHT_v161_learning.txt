@@ -1,0 +1,60 @@
+PASS 320/dark: six navigation buttons
+PASS 320/dark: daily recommendation and two scenarios
+PASS 320/dark: no horizontal overflow
+PASS 320/dark: briefing
+PASS 320/dark: scenario starts
+PASS 320/dark: confidence before feedback
+PASS 320/dark: feedback
+PASS 320/dark: pause/resume retains feedback
+PASS 320/dark: debrief
+PASS 320/dark: profile reflects attempted questions
+PASS 320/dark: review plan
+PASS 320/dark: seven network modules
+PASS 320/dark: module memory
+PASS 320/dark: module prevent
+PASS 320/dark: module readiness
+PASS 320/dark: module simulator
+PASS 320/dark: module connect
+PASS 320/dark: module field
+PASS 320/dark: module human
+PASS 320/dark: no JavaScript page errors
+PASS 390/dark: six navigation buttons
+PASS 390/dark: daily recommendation and two scenarios
+PASS 390/dark: no horizontal overflow
+PASS 390/dark: briefing
+PASS 390/dark: scenario starts
+PASS 390/dark: confidence before feedback
+PASS 390/dark: feedback
+PASS 390/dark: pause/resume retains feedback
+PASS 390/dark: debrief
+PASS 390/dark: profile reflects attempted questions
+PASS 390/dark: review plan
+PASS 390/dark: seven network modules
+PASS 390/dark: module memory
+PASS 390/dark: module prevent
+PASS 390/dark: module readiness
+PASS 390/dark: module simulator
+PASS 390/dark: module connect
+PASS 390/dark: module field
+PASS 390/dark: module human
+PASS 390/dark: no JavaScript page errors
+PASS 430/light: six navigation buttons
+PASS 430/light: daily recommendation and two scenarios
+PASS 430/light: no horizontal overflow
+PASS 430/light: briefing
+PASS 430/light: scenario starts
+PASS 430/light: confidence before feedback
+PASS 430/light: feedback
+PASS 430/light: pause/resume retains feedback
+PASS 430/light: debrief
+PASS 430/light: profile reflects attempted questions
+PASS 430/light: review plan
+PASS 430/light: seven network modules
+PASS 430/light: module memory
+PASS 430/light: module prevent
+PASS 430/light: module readiness
+PASS 430/light: module simulator
+PASS 430/light: module connect
+PASS 430/light: module field
+PASS 430/light: module human
+PASS 430/light: no JavaScript page errors

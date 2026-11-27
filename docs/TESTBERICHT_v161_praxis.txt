@@ -1,0 +1,57 @@
+PASS 320 dark six visual quick links
+PASS 320 dark six tabs
+PASS 320 dark home no overflow
+PASS 320 dark practice default
+PASS 320 dark 62 tasks retained
+PASS 320 dark 268 theory questions
+PASS 320 dark practice no overflow
+PASS 320 dark search finds matching tasks
+PASS 320 dark search empty state
+PASS 320 dark initial completed filter empty
+PASS 320 dark next task opens original task
+PASS 320 dark original criteria retained
+PASS 320 dark theory tab
+PASS 320 dark four theory modes
+PASS 320 dark ten topics
+PASS 320 dark original quiz starts
+PASS 320 dark random ten questions
+PASS 320 dark youth mode remains
+PASS 320 dark no page errors
+PASS 390 dark six visual quick links
+PASS 390 dark six tabs
+PASS 390 dark home no overflow
+PASS 390 dark practice default
+PASS 390 dark 62 tasks retained
+PASS 390 dark 268 theory questions
+PASS 390 dark practice no overflow
+PASS 390 dark search finds matching tasks
+PASS 390 dark search empty state
+PASS 390 dark initial completed filter empty
+PASS 390 dark next task opens original task
+PASS 390 dark original criteria retained
+PASS 390 dark theory tab
+PASS 390 dark four theory modes
+PASS 390 dark ten topics
+PASS 390 dark original quiz starts
+PASS 390 dark random ten questions
+PASS 390 dark youth mode remains
+PASS 390 dark no page errors
+PASS 430 light six visual quick links
+PASS 430 light six tabs
+PASS 430 light home no overflow
+PASS 430 light practice default
+PASS 430 light 62 tasks retained
+PASS 430 light 268 theory questions
+PASS 430 light practice no overflow
+PASS 430 light search finds matching tasks
+PASS 430 light search empty state
+PASS 430 light initial completed filter empty
+PASS 430 light next task opens original task
+PASS 430 light original criteria retained
+PASS 430 light theory tab
+PASS 430 light four theory modes
+PASS 430 light ten topics
+PASS 430 light original quiz starts
+PASS 430 light random ten questions
+PASS 430 light youth mode remains
+PASS 430 light no page errors
