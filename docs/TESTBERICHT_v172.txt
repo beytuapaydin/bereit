@@ -1,0 +1,333 @@
+v172 — executed checks (Chromium; simulated storage)
+58 Academy + 68 glossary + 64 Sprachlabor + 8 scheduling + 117 dialogue/multimedia = 315 PASS records, zero failed checks in these five scripts.
+Counts include static data assertions. Not a full app certification.
+All 147 service-worker listed paths exist in the extracted package (static check).
+Local HTTP test blocked: net::ERR_BLOCKED_BY_ADMINISTRATOR. Actual PWA/offline and persistence not tested.
+
+=== v172academy.log ===
+PASS content counts and all curriculum references
+PASS 320 three levels
+PASS 320 three basic lessons
+PASS 320 dictionary hidden
+PASS 320 new user no invented progress
+PASS 320 level caveat
+PASS 320 targeted vocabulary
+PASS 320 vocabulary scored
+PASS 320 shared record progress
+PASS 320 targeted cloze
+PASS 320 cloze counted separately
+PASS 320 targeted dialogue
+PASS 320 intermediate path
+PASS 320 targeted sentence set
+PASS 320 advanced path
+PASS 320 advanced dialogue
+PASS 320 path progress preserved
+PASS 320 progress survives simulated reload
+PASS 320 no horizontal overflow
+PASS 320 no page errors
+PASS 390 three levels
+PASS 390 three basic lessons
+PASS 390 dictionary hidden
+PASS 390 new user no invented progress
+PASS 390 level caveat
+PASS 390 targeted vocabulary
+PASS 390 vocabulary scored
+PASS 390 shared record progress
+PASS 390 targeted cloze
+PASS 390 cloze counted separately
+PASS 390 targeted dialogue
+PASS 390 intermediate path
+PASS 390 targeted sentence set
+PASS 390 advanced path
+PASS 390 advanced dialogue
+PASS 390 path progress preserved
+PASS 390 progress survives simulated reload
+PASS 390 no horizontal overflow
+PASS 390 no page errors
+PASS 430 three levels
+PASS 430 three basic lessons
+PASS 430 dictionary hidden
+PASS 430 new user no invented progress
+PASS 430 level caveat
+PASS 430 targeted vocabulary
+PASS 430 vocabulary scored
+PASS 430 shared record progress
+PASS 430 targeted cloze
+PASS 430 cloze counted separately
+PASS 430 targeted dialogue
+PASS 430 intermediate path
+PASS 430 targeted sentence set
+PASS 430 advanced path
+PASS 430 advanced dialogue
+PASS 430 path progress preserved
+PASS 430 progress survives simulated reload
+PASS 430 no horizontal overflow
+PASS 430 no page errors
+
+=== v172reg.log ===
+PASS 596 unique terms, 174 definitions and examples, 26 phrases
+PASS all local images
+ENV 320 in-memory storage fixture
+PASS 320 dictionary opens
+PASS 320 all terms
+PASS 320 example shown
+PASS 320 Turkish example
+PASS 320 favorite count
+PASS 320 favorite list
+PASS 320 favorite restored from simulated storage
+PASS 320 favorite removed
+PASS 320 16 Einsatzdeutsch phrases
+PASS 320 phrase filter
+PASS 320 10 Funksprache phrases
+PASS 320 phrase audio controls
+PASS 320 four training modes
+PASS 320 four options
+PASS 320 answer persisted
+PASS 320 initial due date
+PASS 320 training restored from simulated storage
+PASS 320 35 picture cards
+PASS 320 picture loads
+PASS 320 picture explanation and example
+PASS 320 no horizontal overflow
+PASS 320 no page errors
+ENV 390 in-memory storage fixture
+PASS 390 dictionary opens
+PASS 390 all terms
+PASS 390 example shown
+PASS 390 Turkish example
+PASS 390 favorite count
+PASS 390 favorite list
+PASS 390 favorite restored from simulated storage
+PASS 390 favorite removed
+PASS 390 16 Einsatzdeutsch phrases
+PASS 390 phrase filter
+PASS 390 10 Funksprache phrases
+PASS 390 phrase audio controls
+PASS 390 four training modes
+PASS 390 four options
+PASS 390 answer persisted
+PASS 390 initial due date
+PASS 390 training restored from simulated storage
+PASS 390 35 picture cards
+PASS 390 picture loads
+PASS 390 picture explanation and example
+PASS 390 no horizontal overflow
+PASS 390 no page errors
+ENV 430 in-memory storage fixture
+PASS 430 dictionary opens
+PASS 430 all terms
+PASS 430 example shown
+PASS 430 Turkish example
+PASS 430 favorite count
+PASS 430 favorite list
+PASS 430 favorite restored from simulated storage
+PASS 430 favorite removed
+PASS 430 16 Einsatzdeutsch phrases
+PASS 430 phrase filter
+PASS 430 10 Funksprache phrases
+PASS 430 phrase audio controls
+PASS 430 four training modes
+PASS 430 four options
+PASS 430 answer persisted
+PASS 430 initial due date
+PASS 430 training restored from simulated storage
+PASS 430 35 picture cards
+PASS 430 picture loads
+PASS 430 picture explanation and example
+PASS 430 no horizontal overflow
+PASS 430 no page errors
+
+=== v172lab.log ===
+PASS 38 exercise data records
+PASS 320 four lab modes
+PASS 320 dictionary hidden
+PASS 320 correct dictionary count
+PASS 320 cloze blank
+PASS 320 correct cloze
+PASS 320 cloze stored
+PASS 320 incorrect due
+PASS 320 due only
+PASS 320 sentence correct
+PASS 320 sentence separate record
+PASS 320 picture provenance
+PASS 320 description self comparison
+PASS 320 description not scored
+PASS 320 recording privacy notice
+PASS 320 microphone denial fallback
+PASS 320 speaking not scored
+PASS 320 profile separate skills
+PASS 320 backup accepts new types
+PASS 320 stored records restored in simulated reload
+PASS 320 no horizontal overflow
+PASS 320 no runtime errors
+PASS 390 four lab modes
+PASS 390 dictionary hidden
+PASS 390 correct dictionary count
+PASS 390 cloze blank
+PASS 390 correct cloze
+PASS 390 cloze stored
+PASS 390 incorrect due
+PASS 390 due only
+PASS 390 sentence correct
+PASS 390 sentence separate record
+PASS 390 picture provenance
+PASS 390 description self comparison
+PASS 390 description not scored
+PASS 390 recording privacy notice
+PASS 390 microphone denial fallback
+PASS 390 speaking not scored
+PASS 390 profile separate skills
+PASS 390 backup accepts new types
+PASS 390 stored records restored in simulated reload
+PASS 390 no horizontal overflow
+PASS 390 no runtime errors
+PASS 430 four lab modes
+PASS 430 dictionary hidden
+PASS 430 correct dictionary count
+PASS 430 cloze blank
+PASS 430 correct cloze
+PASS 430 cloze stored
+PASS 430 incorrect due
+PASS 430 due only
+PASS 430 sentence correct
+PASS 430 sentence separate record
+PASS 430 picture provenance
+PASS 430 description self comparison
+PASS 430 description not scored
+PASS 430 recording privacy notice
+PASS 430 microphone denial fallback
+PASS 430 speaking not scored
+PASS 430 profile separate skills
+PASS 430 backup accepts new types
+PASS 430 stored records restored in simulated reload
+PASS 430 no horizontal overflow
+PASS 430 no runtime errors
+
+=== v172adapt.log ===
+PASS scheduler: initial, promotion, early, incorrect
+PASS legacy activity conservatively due
+PASS due-only excludes future and fresh items
+PASS legacy totals preserved and new schedule saved
+PASS backup keeps review fields
+PASS recommended dialogue prioritizes legacy due activity
+PASS incorrect dialogue stays due
+PASS no page errors
+
+=== v172multi.log ===
+PASS data dialogue counts
+PASS all dialogue options trilingual
+PASS all 10 picture files exist
+PASS 320 twelve dialogues
+PASS 320 dictionary hidden in practice
+PASS 320 three response options
+PASS 320 prompt translation
+PASS 320 correct reply feedback
+PASS 320 trilingual feedback
+PASS 320 incorrect reply feedback
+PASS 320 dialogue summary
+PASS 320 dialogue outcome saved
+PASS 320 prior favorite retained
+PASS 320 prior translation record retained
+PASS 320 answers locked before audio or reading
+PASS 320 reading alternative opens
+PASS 320 reading not scored as listening
+PASS 320 no false listening record
+PASS 320 next listening item locked
+PASS 320 simulated completed local audio unlocks choices
+PASS 320 listening attempt separate
+PASS 320 picture displayed
+PASS 320 illustration notice
+PASS 320 visual attempt separate
+PASS 320 image failure disables options
+PASS 320 broken image can be skipped
+PASS 320 language storage exported
+PASS 320 backup parser accepts exported state
+PASS 320 merge retains local and imported records
+PASS 320 malformed backup rejected
+PASS 320 invalid record omitted
+PASS 320 replace warns about lost language data
+PASS 320 backup commit and undo in simulated storage
+PASS 320 older undo snapshot preserves language key
+PASS 320 dialogue data restored in simulated reload
+PASS 320 no horizontal overflow
+PASS 320 no page errors
+PASS 390 twelve dialogues
+PASS 390 dictionary hidden in practice
+PASS 390 three response options
+PASS 390 prompt translation
+PASS 390 correct reply feedback
+PASS 390 trilingual feedback
+PASS 390 incorrect reply feedback
+PASS 390 dialogue summary
+PASS 390 dialogue outcome saved
+PASS 390 prior favorite retained
+PASS 390 prior translation record retained
+PASS 390 answers locked before audio or reading
+PASS 390 reading alternative opens
+PASS 390 reading not scored as listening
+PASS 390 no false listening record
+PASS 390 next listening item locked
+PASS 390 simulated completed local audio unlocks choices
+PASS 390 listening attempt separate
+PASS 390 picture displayed
+PASS 390 illustration notice
+PASS 390 visual attempt separate
+PASS 390 image failure disables options
+PASS 390 broken image can be skipped
+PASS 390 language storage exported
+PASS 390 backup parser accepts exported state
+PASS 390 merge retains local and imported records
+PASS 390 malformed backup rejected
+PASS 390 invalid record omitted
+PASS 390 replace warns about lost language data
+PASS 390 backup commit and undo in simulated storage
+PASS 390 older undo snapshot preserves language key
+PASS 390 dialogue data restored in simulated reload
+PASS 390 full dialogue briefing
+PASS 390 full dialogue equipment
+PASS 390 full dialogue practice
+PASS 390 full dialogue observation
+PASS 390 full dialogue radio
+PASS 390 full dialogue handover
+PASS 390 full dialogue international
+PASS 390 full dialogue debrief
+PASS 390 full dialogue inventory
+PASS 390 full dialogue language-help
+PASS 390 full dialogue documentation
+PASS 390 full dialogue team-learning
+PASS 390 no horizontal overflow
+PASS 390 no page errors
+PASS 430 twelve dialogues
+PASS 430 dictionary hidden in practice
+PASS 430 three response options
+PASS 430 prompt translation
+PASS 430 correct reply feedback
+PASS 430 trilingual feedback
+PASS 430 incorrect reply feedback
+PASS 430 dialogue summary
+PASS 430 dialogue outcome saved
+PASS 430 prior favorite retained
+PASS 430 prior translation record retained
+PASS 430 answers locked before audio or reading
+PASS 430 reading alternative opens
+PASS 430 reading not scored as listening
+PASS 430 no false listening record
+PASS 430 next listening item locked
+PASS 430 simulated completed local audio unlocks choices
+PASS 430 listening attempt separate
+PASS 430 picture displayed
+PASS 430 illustration notice
+PASS 430 visual attempt separate
+PASS 430 image failure disables options
+PASS 430 broken image can be skipped
+PASS 430 language storage exported
+PASS 430 backup parser accepts exported state
+PASS 430 merge retains local and imported records
+PASS 430 malformed backup rejected
+PASS 430 invalid record omitted
+PASS 430 replace warns about lost language data
+PASS 430 backup commit and undo in simulated storage
+PASS 430 older undo snapshot preserves language key
+PASS 430 dialogue data restored in simulated reload
+PASS 430 no horizontal overflow
+PASS 430 no page errors

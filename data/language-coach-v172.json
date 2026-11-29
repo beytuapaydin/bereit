@@ -1,0 +1,3363 @@
+{
+  "status": "editorial_draft",
+  "dialogues": [
+    {
+      "id": "briefing",
+      "title": "Auftrag verstehen",
+      "context": "Du bist bei einer fiktiven Ausbildungsbesprechung.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du hast die Aufgabe nicht verstanden. Was sagst du?",
+            "en": "You did not understand the task. What do you say?",
+            "tr": "Görevi anlamadın. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Die Aufgabe ist abgeschlossen.",
+              "en": "The task is finished.",
+              "tr": "Görev tamamlandı."
+            },
+            {
+              "de": "Noch nicht ganz. Kannst du sie bitte wiederholen?",
+              "en": "Not quite yet. Could you repeat it, please?",
+              "tr": "Henüz tam olarak değil. Lütfen tekrar eder misin?"
+            },
+            {
+              "de": "Das Gerät ist im Fahrzeug.",
+              "en": "The equipment is in the vehicle.",
+              "tr": "Cihaz araçta."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Du bittest ausdrücklich um Wiederholung.",
+            "en": "You explicitly ask for repetition.",
+            "tr": "Açıkça tekrar edilmesini istiyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du weißt nicht, wer zuständig ist. Welche Information fehlt dir?",
+            "en": "You do not know who is responsible. What information is missing?",
+            "tr": "Kimin sorumlu olduğunu bilmiyorsun. Hangi bilgi eksik?"
+          },
+          "options": [
+            {
+              "de": "Vielen Dank für das Essen.",
+              "en": "Thank you for the meal.",
+              "tr": "Yemek için teşekkürler."
+            },
+            {
+              "de": "Ich habe keine Frage.",
+              "en": "I have no question.",
+              "tr": "Sorum yok."
+            },
+            {
+              "de": "Ich weiß noch nicht, wer zuständig ist.",
+              "en": "I do not yet know who is responsible.",
+              "tr": "Kimin sorumlu olduğunu henüz bilmiyorum."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Du benennst die fehlende Information konkret.",
+            "en": "You specify the missing information.",
+            "tr": "Eksik bilgiyi somut olarak belirtiyorsun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "title": "Geräteausgabe",
+      "context": "Du lernst die Sprache bei einer fiktiven Geräteausgabe.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du suchst einen Stromerzeuger. Welches Gerät suchst du?",
+            "en": "You are looking for a generator. Which piece of equipment do you need?",
+            "tr": "Jeneratör arıyorsun. Hangi cihaza ihtiyacın var?"
+          },
+          "options": [
+            {
+              "de": "Ich suche den Stromerzeuger.",
+              "en": "I am looking for the generator.",
+              "tr": "Jeneratörü arıyorum."
+            },
+            {
+              "de": "Die Meldung ist unklar.",
+              "en": "The message is unclear.",
+              "tr": "Bildirim belirsiz."
+            },
+            {
+              "de": "Ich bin gestern angekommen.",
+              "en": "I arrived yesterday.",
+              "tr": "Dün geldim."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Die Antwort nennt das gesuchte Gerät.",
+            "en": "The answer names the equipment requested.",
+            "tr": "Cevap aranan cihazı belirtiyor."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du kennst dieses Modell noch nicht. Wie antwortest du?",
+            "en": "You are not familiar with this model yet. How do you respond?",
+            "tr": "Bu modeli henüz tanımıyorsun. Nasıl cevap verirsin?"
+          },
+          "options": [
+            {
+              "de": "Ja, das Wetter ist schön.",
+              "en": "Yes, the weather is nice.",
+              "tr": "Evet, hava güzel."
+            },
+            {
+              "de": "Nein, ich bin mit diesem Modell noch nicht vertraut.",
+              "en": "No, I am not yet familiar with this model.",
+              "tr": "Hayır, bu modele henüz aşina değilim."
+            },
+            {
+              "de": "Das Wort ist im Wörterbuch.",
+              "en": "The word is in the dictionary.",
+              "tr": "Kelime sözlükte."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Die Antwort beschreibt deinen Kenntnisstand.",
+            "en": "The answer describes your familiarity.",
+            "tr": "Cevap bilgi düzeyini açıklıyor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Beim Ausbildungsdienst",
+      "context": "Ein fiktiver Ausbilder erklärt einen Fachbegriff.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du verstehst den Fachbegriff nicht. Wie bittest du um eine Erklärung?",
+            "en": "You do not understand the technical term. How do you ask for an explanation?",
+            "tr": "Teknik terimi anlamıyorsun. Nasıl açıklama istersin?"
+          },
+          "options": [
+            {
+              "de": "Das Fahrzeug steht draußen.",
+              "en": "The vehicle is outside.",
+              "tr": "Araç dışarıda."
+            },
+            {
+              "de": "Die Schicht ist vorbei.",
+              "en": "The shift is over.",
+              "tr": "Vardiya bitti."
+            },
+            {
+              "de": "Kannst du mir den Begriff bitte erklären?",
+              "en": "Could you explain the term to me, please?",
+              "tr": "Terimi bana açıklayabilir misin?"
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Eine Rückfrage hilft beim Verständnis.",
+            "en": "A follow-up question helps understanding.",
+            "tr": "Ek soru anlamayı kolaylaştırır."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du möchtest die Aufgabe erneut üben. Was sagst du?",
+            "en": "You want to practise the task again. What do you say?",
+            "tr": "Görevi tekrar çalışmak istiyorsun. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Ja, ich möchte die Aufgabe noch einmal üben.",
+              "en": "Yes, I would like to practise the task again.",
+              "tr": "Evet, görevi bir kez daha çalışmak istiyorum."
+            },
+            {
+              "de": "Die Tür ist offen.",
+              "en": "The door is open.",
+              "tr": "Kapı açık."
+            },
+            {
+              "de": "Ich habe den Anruf erhalten.",
+              "en": "I received the call.",
+              "tr": "Aramayı aldım."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Du formulierst einen konkreten Übungswunsch.",
+            "en": "You express a specific practice request.",
+            "tr": "Somut bir çalışma isteğini ifade ediyorsun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "observation",
+      "title": "Beobachtung oder Vermutung?",
+      "context": "Fiktive Lagebesprechung: Du übst genaue Formulierungen.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du hast nur Wasser auf der Straße gesehen. Was hast du selbst beobachtet?",
+            "en": "You only saw water on the street. What did you observe yourself?",
+            "tr": "Sadece sokakta su gördün. Kendin ne gözlemledin?"
+          },
+          "options": [
+            {
+              "de": "Alle Keller sind sicher überflutet.",
+              "en": "All basements are definitely flooded.",
+              "tr": "Bütün bodrumlar kesinlikle su altında."
+            },
+            {
+              "de": "Ich habe Wasser auf der Straße gesehen.",
+              "en": "I saw water on the street.",
+              "tr": "Sokakta su gördüm."
+            },
+            {
+              "de": "Ich vermute, dass niemand da ist.",
+              "en": "I assume nobody is there.",
+              "tr": "Kimsenin orada olmadığını tahmin ediyorum."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Die Aussage beschreibt eine Beobachtung, keine Schlussfolgerung.",
+            "en": "The statement describes an observation, not a conclusion.",
+            "tr": "İfade bir çıkarım değil, gözlem anlatıyor."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Die Ursache ist nicht bestätigt. Was sagst du?",
+            "en": "The cause is not confirmed. What do you say?",
+            "tr": "Neden doğrulanmadı. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Ja, die Ursache steht fest.",
+              "en": "Yes, the cause is certain.",
+              "tr": "Evet, neden kesin."
+            },
+            {
+              "de": "Das ist meine Lieblingsaufgabe.",
+              "en": "That is my favourite task.",
+              "tr": "Bu benim en sevdiğim görev."
+            },
+            {
+              "de": "Nein, die Ursache ist noch nicht bestätigt.",
+              "en": "No, the cause has not been confirmed yet.",
+              "tr": "Hayır, neden henüz doğrulanmadı."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Du kennzeichnest die Unsicherheit.",
+            "en": "You indicate the uncertainty.",
+            "tr": "Belirsizliği belirtiyorsun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "title": "Meldung nicht verstanden",
+      "context": "Fiktive Sprachübung, kein offizielles Funkverfahren.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du hast nur einen Teil der Meldung verstanden. Was sagst du?",
+            "en": "You understood only part of the message. What do you say?",
+            "tr": "Bildirimin yalnızca bir kısmını anladın. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Ich habe die Meldung nicht vollständig verstanden.",
+              "en": "I did not fully understand the message.",
+              "tr": "Bildirimi tam olarak anlamadım."
+            },
+            {
+              "de": "Die Meldung ist vollständig angekommen.",
+              "en": "The message arrived in full.",
+              "tr": "Bildirim eksiksiz ulaştı."
+            },
+            {
+              "de": "Das ist ein neues Gerät.",
+              "en": "That is a new device.",
+              "tr": "Bu yeni bir cihaz."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Du machst deutlich, dass dir ein Teil fehlt.",
+            "en": "You make clear that part of the message is missing.",
+            "tr": "Bildirimin bir kısmının eksik olduğunu belirtiyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Was möchtest du jetzt sagen?",
+            "en": "What would you like to say now?",
+            "tr": "Şimdi ne söylemek istersin?"
+          },
+          "options": [
+            {
+              "de": "Auf Wiedersehen.",
+              "en": "Goodbye.",
+              "tr": "Hoşça kalın."
+            },
+            {
+              "de": "Bitte wiederholen.",
+              "en": "Please repeat.",
+              "tr": "Lütfen tekrarlayın."
+            },
+            {
+              "de": "Keine weiteren Fragen.",
+              "en": "No further questions.",
+              "tr": "Başka soru yok."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Die Formulierung bittet um Wiederholung; lokale Funkregeln gelten weiterhin.",
+            "en": "The phrase requests repetition; local radio rules still apply.",
+            "tr": "İfade tekrar ister; yerel telsiz kuralları geçerlidir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "handover",
+      "title": "Übergabe im Team",
+      "context": "Fiktive Übergabe eines Übungsmaterials.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Das Material liegt im Gerätefach. Wo befindet es sich?",
+            "en": "The material is in the equipment compartment. Where is it?",
+            "tr": "Malzeme ekipman bölmesinde. Nerede bulunuyor?"
+          },
+          "options": [
+            {
+              "de": "Ich bin mir nicht sicher, ob ich morgen Zeit habe.",
+              "en": "I am not sure whether I have time tomorrow.",
+              "tr": "Yarın vaktim olup olmadığından emin değilim."
+            },
+            {
+              "de": "Die Übung war interessant.",
+              "en": "The exercise was interesting.",
+              "tr": "Tatbikat ilginçti."
+            },
+            {
+              "de": "Das Material liegt im Gerätefach.",
+              "en": "The material is in the equipment compartment.",
+              "tr": "Malzeme ekipman bölmesinde."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Die Antwort gibt den Ort an.",
+            "en": "The response gives the location.",
+            "tr": "Cevap konumu belirtiyor."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du hast die Unterlagen erhalten. Wie bestätigst du das?",
+            "en": "You have received the documents. How do you confirm this?",
+            "tr": "Belgeleri aldın. Bunu nasıl doğrularsın?"
+          },
+          "options": [
+            {
+              "de": "Ja, ich habe die Unterlagen erhalten.",
+              "en": "Yes, I have received the documents.",
+              "tr": "Evet, belgeleri aldım."
+            },
+            {
+              "de": "Die Unterlagen fehlen mir noch.",
+              "en": "I am still missing the documents.",
+              "tr": "Belgeler henüz bende yok."
+            },
+            {
+              "de": "Der Wasserstand ist gesunken.",
+              "en": "The water level has fallen.",
+              "tr": "Su seviyesi düştü."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Du bestätigst hier den Erhalt der Unterlagen.",
+            "en": "Here you confirm receipt of the documents.",
+            "tr": "Burada belgeleri aldığını doğruluyorsun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "title": "Internationales Team",
+      "context": "Ein fiktiver Austausch mit einem englischsprachigen Team.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Wie heißt „lifting bag“ auf Deutsch?",
+            "en": "What is “lifting bag” in German?",
+            "tr": "“Lifting bag” Almanca ne demek?"
+          },
+          "options": [
+            {
+              "de": "Rettungsweste.",
+              "en": "Life jacket.",
+              "tr": "Can yeleği."
+            },
+            {
+              "de": "Hebekissen.",
+              "en": "Lifting bag.",
+              "tr": "Kaldırma yastığı."
+            },
+            {
+              "de": "Brechstange.",
+              "en": "Crowbar.",
+              "tr": "Levye."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Hebekissen ist die passende deutsche Bezeichnung.",
+            "en": "Hebekissen is the matching German term.",
+            "tr": "Hebekissen uygun Almanca terimdir."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du bist bei der Übersetzung unsicher. Was sagst du?",
+            "en": "You are unsure about the translation. What do you say?",
+            "tr": "Çeviriden emin değilsin. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Alle Länder benutzen dieselben Regeln.",
+              "en": "All countries use the same rules.",
+              "tr": "Bütün ülkeler aynı kuralları kullanır."
+            },
+            {
+              "de": "Ich brauche keine Erklärung.",
+              "en": "I do not need an explanation.",
+              "tr": "Açıklamaya ihtiyacım yok."
+            },
+            {
+              "de": "Ich möchte die Bedeutung noch einmal abgleichen.",
+              "en": "I would like to double-check the meaning.",
+              "tr": "Anlamı bir kez daha karşılaştırmak istiyorum."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Bei Fachbegriffen ist ein Abgleich hilfreich.",
+            "en": "Checking the meaning of technical terms is useful.",
+            "tr": "Teknik terimlerin anlamını karşılaştırmak faydalıdır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "debrief",
+      "title": "Nachbesprechung",
+      "context": "Fiktive Reflexion nach einer Übung.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Einige Fachbegriffe waren neu für dich. Was war schwierig?",
+            "en": "Some technical terms were new to you. What was difficult?",
+            "tr": "Bazı teknik terimler senin için yeniydi. Ne zordu?"
+          },
+          "options": [
+            {
+              "de": "Einige Fachbegriffe waren für mich neu.",
+              "en": "Some technical terms were new to me.",
+              "tr": "Bazı teknik terimler benim için yeniydi."
+            },
+            {
+              "de": "Das Fahrzeug ist blau.",
+              "en": "The vehicle is blue.",
+              "tr": "Araç mavi."
+            },
+            {
+              "de": "Die Pause beginnt um zehn.",
+              "en": "The break starts at ten.",
+              "tr": "Mola saat onda başlıyor."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Du beschreibst eine konkrete Lernschwierigkeit.",
+            "en": "You describe a specific learning difficulty.",
+            "tr": "Somut bir öğrenme zorluğunu açıklıyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du willst Fachbegriffe sicherer verwenden. Was ist dein Lernziel?",
+            "en": "You want to use technical terms more confidently. What is your learning goal?",
+            "tr": "Teknik terimleri daha güvenli kullanmak istiyorsun. Öğrenme hedefin nedir?"
+          },
+          "options": [
+            {
+              "de": "Heute ist Sonntag.",
+              "en": "Today is Sunday.",
+              "tr": "Bugün pazar."
+            },
+            {
+              "de": "Ich möchte die Fachbegriffe sicherer verwenden.",
+              "en": "I would like to use technical terms more confidently.",
+              "tr": "Teknik terimleri daha doğru ve kendimden emin biçimde kullanmak istiyorum."
+            },
+            {
+              "de": "Ich habe das Fenster geöffnet.",
+              "en": "I opened the window.",
+              "tr": "Pencereyi açtım."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Die Antwort benennt ein Lernziel.",
+            "en": "The answer identifies a learning goal.",
+            "tr": "Cevap bir öğrenme hedefi belirtiyor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "inventory",
+      "title": "Materialbestand klären",
+      "context": "Fiktive Übung im Materiallager.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du findest einen Gegenstand nicht auf der Liste. Was fragst du?",
+            "en": "You cannot find an item on the list. What do you ask?",
+            "tr": "Bir nesneyi listede bulamıyorsun. Ne sorarsın?"
+          },
+          "options": [
+            {
+              "de": "Ist dieser Gegenstand in der Liste erfasst?",
+              "en": "Is this item recorded on the list?",
+              "tr": "Bu nesne listede kayıtlı mı?"
+            },
+            {
+              "de": "Die Liste ist vollständig.",
+              "en": "The list is complete.",
+              "tr": "Liste eksiksiz."
+            },
+            {
+              "de": "Ich bin gestern angekommen.",
+              "en": "I arrived yesterday.",
+              "tr": "Dün geldim."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Die Frage klärt den Eintrag.",
+            "en": "The question clarifies the entry.",
+            "tr": "Soru kaydı netleştirir."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Die angegebene Menge weicht ab. Wie beschreibst du das?",
+            "en": "The quantity differs from the listed amount. How do you describe that?",
+            "tr": "Miktar listedekinden farklı. Nasıl açıklarsın?"
+          },
+          "options": [
+            {
+              "de": "Die Menge stimmt überein.",
+              "en": "The quantity matches.",
+              "tr": "Miktar uyuşuyor."
+            },
+            {
+              "de": "Die Stückzahl stimmt nicht mit der Liste überein.",
+              "en": "The item count does not match the list.",
+              "tr": "Adet sayısı listeyle uyuşmuyor."
+            },
+            {
+              "de": "Die Liste ist blau.",
+              "en": "The list is blue.",
+              "tr": "Liste mavi."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Du benennst die Abweichung konkret.",
+            "en": "You identify the discrepancy specifically.",
+            "tr": "Farkı somut olarak belirtiyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du möchtest wissen, wo das Material liegt. Was fragst du?",
+            "en": "You want to know where the supplies are stored. What do you ask?",
+            "tr": "Malzemenin nerede olduğunu öğrenmek istiyorsun. Ne sorarsın?"
+          },
+          "options": [
+            {
+              "de": "Wann ist die Pause?",
+              "en": "When is the break?",
+              "tr": "Mola ne zaman?"
+            },
+            {
+              "de": "Das Material ist vollständig.",
+              "en": "The supplies are complete.",
+              "tr": "Malzeme eksiksiz."
+            },
+            {
+              "de": "Wo ist der Lagerort?",
+              "en": "Where is the storage location?",
+              "tr": "Depolama yeri nerede?"
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Die Frage betrifft den gesuchten Ort.",
+            "en": "The question addresses the location.",
+            "tr": "Soru aranan konumla ilgilidir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "language-help",
+      "title": "Fachbegriffe klären",
+      "context": "Fiktives Gespräch während einer Ausbildung.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Ein Fachbegriff ist dir unbekannt. Was fragst du?",
+            "en": "A technical term is unfamiliar. What do you ask?",
+            "tr": "Bir teknik terimi bilmiyorsun. Ne sorarsın?"
+          },
+          "options": [
+            {
+              "de": "Ich kenne alle Begriffe.",
+              "en": "I know all the terms.",
+              "tr": "Bütün terimleri biliyorum."
+            },
+            {
+              "de": "Was bedeutet dieser Begriff?",
+              "en": "What does this term mean?",
+              "tr": "Bu terim ne anlama geliyor?"
+            },
+            {
+              "de": "Die Übung ist vorbei.",
+              "en": "The exercise is over.",
+              "tr": "Eğitim bitti."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Du bittest um eine Definition.",
+            "en": "You ask for a definition.",
+            "tr": "Tanım istiyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Die Erklärung war zu schnell. Was sagst du?",
+            "en": "The explanation was too fast. What do you say?",
+            "tr": "Açıklama çok hızlıydı. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Kannst du bitte langsamer sprechen?",
+              "en": "Could you speak more slowly, please?",
+              "tr": "Lütfen daha yavaş konuşabilir misin?"
+            },
+            {
+              "de": "Bitte sprich schneller.",
+              "en": "Please speak faster.",
+              "tr": "Lütfen daha hızlı konuş."
+            },
+            {
+              "de": "Ich bin fertig.",
+              "en": "I am finished.",
+              "tr": "Bitirdim."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Du formulierst dein Sprachbedürfnis.",
+            "en": "You express your language need.",
+            "tr": "Dil ihtiyacını ifade ediyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du möchtest ein Beispiel hören. Wie fragst du?",
+            "en": "You want to hear an example. How do you ask?",
+            "tr": "Bir örnek duymak istiyorsun. Nasıl sorarsın?"
+          },
+          "options": [
+            {
+              "de": "Das Beispiel war falsch.",
+              "en": "The example was wrong.",
+              "tr": "Örnek yanlıştı."
+            },
+            {
+              "de": "Ich habe keine Zeit.",
+              "en": "I have no time.",
+              "tr": "Vaktim yok."
+            },
+            {
+              "de": "Kannst du mir ein Beispiel nennen?",
+              "en": "Could you give me an example?",
+              "tr": "Bana bir örnek verebilir misin?"
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Du bittest um ein Beispiel.",
+            "en": "You ask for an example.",
+            "tr": "Örnek istiyorsun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "documentation",
+      "title": "Dokumentation verstehen",
+      "context": "Fiktive Besprechung einer Übungsdokumentation.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du weißt nicht, wann etwas beobachtet wurde. Was fragst du?",
+            "en": "You do not know when something was observed. What do you ask?",
+            "tr": "Bir şeyin ne zaman gözlemlendiğini bilmiyorsun. Ne sorarsın?"
+          },
+          "options": [
+            {
+              "de": "Wann wurde das beobachtet?",
+              "en": "When was that observed?",
+              "tr": "Bu ne zaman gözlemlendi?"
+            },
+            {
+              "de": "Alles ist bestätigt.",
+              "en": "Everything is confirmed.",
+              "tr": "Her şey doğrulandı."
+            },
+            {
+              "de": "Das steht im Lager.",
+              "en": "It is in storage.",
+              "tr": "Depoda bulunuyor."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Du fragst nach dem Zeitpunkt.",
+            "en": "You ask about the time.",
+            "tr": "Zamanı soruyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Eine Angabe wurde noch nicht bestätigt. Wie formulierst du das?",
+            "en": "A detail has not yet been confirmed. How do you express that?",
+            "tr": "Bir bilgi henüz doğrulanmadı. Nasıl ifade edersin?"
+          },
+          "options": [
+            {
+              "de": "Die Angabe ist sicher.",
+              "en": "The information is certain.",
+              "tr": "Bilgi kesin."
+            },
+            {
+              "de": "Diese Angabe ist noch nicht bestätigt.",
+              "en": "This information has not yet been confirmed.",
+              "tr": "Bu bilgi henüz doğrulanmadı."
+            },
+            {
+              "de": "Die Angabe ist unwichtig.",
+              "en": "The information is unimportant.",
+              "tr": "Bilgi önemsiz."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Du machst die Unsicherheit deutlich.",
+            "en": "You make the uncertainty explicit.",
+            "tr": "Belirsizliği açıkça ifade ediyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du möchtest den Eintrag noch einmal lesen. Was sagst du?",
+            "en": "You want to read the entry again. What do you say?",
+            "tr": "Kaydı yeniden okumak istiyorsun. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Ich möchte die Liste löschen.",
+              "en": "I want to delete the list.",
+              "tr": "Listeyi silmek istiyorum."
+            },
+            {
+              "de": "Der Eintrag fehlt.",
+              "en": "The entry is missing.",
+              "tr": "Kayıt eksik."
+            },
+            {
+              "de": "Kann ich den Eintrag noch einmal lesen?",
+              "en": "Can I read the entry again?",
+              "tr": "Kaydı bir kez daha okuyabilir miyim?"
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Du bittest um erneutes Lesen.",
+            "en": "You ask to read again.",
+            "tr": "Tekrar okumayı istiyorsun."
+          }
+        }
+      ]
+    },
+    {
+      "id": "team-learning",
+      "title": "Gemeinsam lernen",
+      "context": "Fiktive Nachbesprechung eines Ausbildungsabends.",
+      "turns": [
+        {
+          "prompt": {
+            "de": "Du möchtest Rückmeldung zu deiner Erklärung. Was sagst du?",
+            "en": "You want feedback on your explanation. What do you say?",
+            "tr": "Açıklaman hakkında geri bildirim istiyorsun. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Was kann ich verständlicher erklären?",
+              "en": "What could I explain more clearly?",
+              "tr": "Neyi daha anlaşılır açıklayabilirim?"
+            },
+            {
+              "de": "Alles war perfekt.",
+              "en": "Everything was perfect.",
+              "tr": "Her şey mükemmeldi."
+            },
+            {
+              "de": "Das Material fehlt.",
+              "en": "The supplies are missing.",
+              "tr": "Malzeme eksik."
+            }
+          ],
+          "correct": 0,
+          "feedback": {
+            "de": "Du bittest um gezielte Rückmeldung.",
+            "en": "You ask for specific feedback.",
+            "tr": "Belirli bir geri bildirim istiyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Ein Teammitglied hat einen anderen Vorschlag. Wie fragst du nach?",
+            "en": "A teammate has a different suggestion. How do you ask about it?",
+            "tr": "Bir ekip arkadaşının farklı önerisi var. Nasıl sorarsın?"
+          },
+          "options": [
+            {
+              "de": "Das ist unmöglich.",
+              "en": "That is impossible.",
+              "tr": "Bu imkânsız."
+            },
+            {
+              "de": "Kannst du deinen Vorschlag erläutern?",
+              "en": "Could you explain your suggestion?",
+              "tr": "Önerini açıklayabilir misin?"
+            },
+            {
+              "de": "Ich habe keine Fragen.",
+              "en": "I have no questions.",
+              "tr": "Sorum yok."
+            }
+          ],
+          "correct": 1,
+          "feedback": {
+            "de": "Du bittest um Erläuterung, ohne zu urteilen.",
+            "en": "You ask for clarification without judging.",
+            "tr": "Yargılamadan açıklama istiyorsun."
+          }
+        },
+        {
+          "prompt": {
+            "de": "Du möchtest einen Begriff später wiederholen. Was sagst du?",
+            "en": "You want to review a term later. What do you say?",
+            "tr": "Bir terimi daha sonra tekrar etmek istiyorsun. Ne söylersin?"
+          },
+          "options": [
+            {
+              "de": "Ich kenne das schon sicher.",
+              "en": "I already know that well.",
+              "tr": "Bunu zaten iyi biliyorum."
+            },
+            {
+              "de": "Die Liste ist leer.",
+              "en": "The list is empty.",
+              "tr": "Liste boş."
+            },
+            {
+              "de": "Diesen Begriff möchte ich noch einmal üben.",
+              "en": "I would like to practise this term again.",
+              "tr": "Bu terimi tekrar çalışmak istiyorum."
+            }
+          ],
+          "correct": 2,
+          "feedback": {
+            "de": "Du benennst einen Lernbedarf.",
+            "en": "You identify a learning need.",
+            "tr": "Bir öğrenme ihtiyacını belirtiyorsun."
+          }
+        }
+      ]
+    }
+  ],
+  "imageTerms": [
+    "Motorsäge",
+    "Stromerzeuger",
+    "Rettungsweste",
+    "Brechstange",
+    "Sandsack",
+    "Leuchtballon",
+    "Schlagbohrmaschine",
+    "Hebekissen",
+    "Trennschleifer",
+    "Rettungsschere"
+  ],
+  "note": "Sprachübung, keine Einsatzanweisung. Bilder KI-Illustrationen, nicht fachlich geprüft.",
+  "entries": {
+    "Motorsäge": {
+      "de": "Motorbetriebenes Werkzeug mit umlaufender Sägekette.",
+      "en": "Powered tool with a moving saw chain.",
+      "tr": "Hareketli testere zinciri bulunan motorlu kesme aleti.",
+      "asset": "saege",
+      "image": "./img/dev-cover/saege.webp",
+      "example": {
+        "de": "Die Motorsäge liegt im Gerätefach.",
+        "en": "The chainsaw is in the equipment compartment.",
+        "tr": "Motorlu testere ekipman bölmesinde."
+      }
+    },
+    "Stromerzeuger": {
+      "de": "Gerät zur Erzeugung elektrischer Energie.",
+      "en": "Device that generates electrical energy.",
+      "tr": "Elektrik enerjisi üreten cihaz.",
+      "asset": "strom",
+      "image": "./img/dev-cover/strom.webp",
+      "example": {
+        "de": "Der Stromerzeuger ist noch ausgeschaltet.",
+        "en": "The generator is still switched off.",
+        "tr": "Jeneratör henüz kapalı."
+      }
+    },
+    "Steckleiter": {
+      "de": "Leiter aus zusammensteckbaren Teilen.",
+      "en": "Ladder made of connectable sections.",
+      "tr": "Birleştirilebilir bölümlerden oluşan merdiven.",
+      "asset": "leiter",
+      "image": "./img/dev-cover/leiter.webp",
+      "example": {
+        "de": "Die Steckleiter besteht aus mehreren Teilen.",
+        "en": "The push-fit ladder consists of several sections.",
+        "tr": "Birleştirilebilir merdiven birkaç parçadan oluşur."
+      }
+    },
+    "Trennschleifer": {
+      "de": "Werkzeug zum Trennen von Material mit einer Trennscheibe.",
+      "en": "Tool for cutting material with a cutting disc.",
+      "tr": "Kesme diskiyle malzeme ayıran alet.",
+      "asset": "trenn",
+      "image": "./img/dev-cover/trenn.webp",
+      "example": {
+        "de": "Der Trennschleifer gehört zu den Schneidgeräten.",
+        "en": "The cut-off grinder is a cutting tool.",
+        "tr": "Diskli kesici, kesme aletleri arasındadır."
+      }
+    },
+    "Motortrennschleifer": {
+      "de": "Motorbetriebenes Schneidgerät mit Trennscheibe.",
+      "en": "Engine-driven cutting tool with a cutting disc.",
+      "tr": "Motorla çalışan diskli kesme cihazı.",
+      "asset": "mtrenn",
+      "image": "./img/dev-cover/mtrenn.webp",
+      "example": {
+        "de": "Der Motortrennschleifer steht im Lager.",
+        "en": "The petrol cut-off saw is in storage.",
+        "tr": "Motorlu diskli kesici depoda."
+      }
+    },
+    "Schlagbohrmaschine": {
+      "de": "Bohrmaschine mit zuschaltbarer Schlagfunktion.",
+      "en": "Drill with a selectable percussion function.",
+      "tr": "Darbe işlevi bulunan matkap.",
+      "asset": "bohr",
+      "image": "./img/dev-cover/bohr.webp",
+      "example": {
+        "de": "Die Schlagbohrmaschine ist im Werkzeugkoffer.",
+        "en": "The hammer drill is in the toolbox.",
+        "tr": "Darbeli matkap alet çantasında."
+      }
+    },
+    "Säbelsäge": {
+      "de": "Säge mit vor- und zurückbewegtem Sägeblatt.",
+      "en": "Saw with a reciprocating blade.",
+      "tr": "İleri geri hareket eden testere bıçaklı alet.",
+      "asset": "saebel",
+      "image": "./img/dev-cover/saebel.webp",
+      "example": {
+        "de": "Die Säbelsäge hat ein wechselbares Sägeblatt.",
+        "en": "The reciprocating saw has a replaceable blade.",
+        "tr": "Tilki kuyruğu testerenin değiştirilebilir bıçağı vardır."
+      }
+    },
+    "Zuggerät": {
+      "de": "Gerät zum Aufbringen einer Zugkraft.",
+      "en": "Device for applying a pulling force.",
+      "tr": "Çekme kuvveti uygulayan cihaz.",
+      "asset": "zug",
+      "image": "./img/dev-cover/zug.webp",
+      "example": {
+        "de": "Das Zuggerät ist Gegenstand der heutigen Ausbildung.",
+        "en": "The pulling device is the subject of today's training.",
+        "tr": "Çekme cihazı bugünkü eğitimin konusu."
+      }
+    },
+    "Hebekissen": {
+      "de": "Aufblasbares Kissen zum Anheben von Lasten.",
+      "en": "Inflatable bag used for lifting loads.",
+      "tr": "Yükleri kaldırmaya yönelik şişirilebilir yastık.",
+      "asset": "hebe",
+      "image": "./img/dev-cover/hebe.webp",
+      "example": {
+        "de": "Das Hebekissen ist ein Hebemittel.",
+        "en": "The lifting bag is a lifting device.",
+        "tr": "Kaldırma yastığı bir kaldırma aracıdır."
+      }
+    },
+    "Hebe-/Pressgerät": {
+      "de": "Gerät zum Aufbringen von Hebe- oder Druckkräften.",
+      "en": "Device that applies lifting or pressing forces.",
+      "tr": "Kaldırma veya basma kuvveti uygulayan cihaz.",
+      "asset": "press",
+      "image": "./img/dev-cover/press.webp",
+      "example": {
+        "de": "Das Hebe-/Pressgerät wird im Unterricht vorgestellt.",
+        "en": "The lifting and pressing device is introduced in the lesson.",
+        "tr": "Kaldırma ve pres cihazı derste tanıtılıyor."
+      }
+    },
+    "Brechstange": {
+      "de": "Stange, die als Hebel verwendet wird.",
+      "en": "Bar used as a lever.",
+      "tr": "Kaldıraç olarak kullanılan metal çubuk.",
+      "asset": "brech",
+      "image": "./img/dev-cover/brech.webp",
+      "example": {
+        "de": "Die Brechstange liegt neben dem Werkzeugkoffer.",
+        "en": "The crowbar is next to the toolbox.",
+        "tr": "Levye alet çantasının yanında."
+      }
+    },
+    "Heber und Winde": {
+      "de": "Bezeichnungen für Geräte zum Heben beziehungsweise Bewegen von Lasten.",
+      "en": "Names for devices used to lift or move loads.",
+      "tr": "Yükleri kaldırmak veya hareket ettirmek için kullanılan cihaz adları.",
+      "asset": "heber",
+      "image": "./img/dev-cover/heber.webp",
+      "example": {
+        "de": "Heber und Winde sind Thema der Übung.",
+        "en": "Jacks and winches are the subject of the exercise.",
+        "tr": "Kriko ve vinç alıştırmanın konusu."
+      }
+    },
+    "Rettungsweste": {
+      "de": "Auftriebsmittel, das zur persönlichen Sicherheit im Wasser beiträgt.",
+      "en": "Buoyancy device that contributes to personal safety in water.",
+      "tr": "Suda kişisel güvenliğe katkı sağlayan yüzdürme donanımı.",
+      "asset": "weste",
+      "image": "./img/dev-cover/weste.webp",
+      "example": {
+        "de": "Die Rettungsweste hat ein Typenschild.",
+        "en": "The life jacket has an identification label.",
+        "tr": "Can yeleğinin bir tanıtım etiketi vardır."
+      }
+    },
+    "Tauchpumpe, Strahlrohr": {
+      "de": "Zwei unterschiedliche Geräte: Pumpe zur Wasserförderung und Rohr zur Wasserabgabe.",
+      "en": "Two distinct devices: a water pump and a discharge nozzle.",
+      "tr": "İki farklı cihaz: su pompası ve su çıkış lansı.",
+      "asset": "tauch",
+      "image": "./img/dev-cover/tauch.webp",
+      "example": {
+        "de": "Tauchpumpe und Strahlrohr sind verschiedene Geräte.",
+        "en": "A submersible pump and a nozzle are different devices.",
+        "tr": "Dalgıç pompa ve lans farklı cihazlardır."
+      }
+    },
+    "Sandsack": {
+      "de": "Mit Sand gefüllter Sack, etwa als Element einer Schutzbarriere.",
+      "en": "Bag filled with sand, for example as part of a protective barrier.",
+      "tr": "Örneğin koruyucu bariyerde kullanılan kum dolu torba.",
+      "asset": "sand",
+      "image": "./img/dev-cover/sand.webp",
+      "example": {
+        "de": "Der Sandsack ist mit Sand gefüllt.",
+        "en": "The sandbag is filled with sand.",
+        "tr": "Kum torbası kumla dolu."
+      }
+    },
+    "Rettungsschere": {
+      "de": "Schneidgerät für die technische Rettung.",
+      "en": "Cutting tool used in technical rescue.",
+      "tr": "Teknik kurtarmada kullanılan kesme cihazı.",
+      "asset": "hyd",
+      "image": "./img/dev-cover/hyd.webp",
+      "example": {
+        "de": "Die Rettungsschere gehört zur technischen Ausrüstung.",
+        "en": "The rescue cutter is part of the technical equipment.",
+        "tr": "Kurtarma makası teknik ekipmanın parçasıdır."
+      }
+    },
+    "Leuchtballon": {
+      "de": "Beleuchtungseinrichtung mit ballonförmiger Lichtfläche.",
+      "en": "Lighting device with a balloon-shaped illuminated surface.",
+      "tr": "Balon biçimli ışık yüzeyine sahip aydınlatma cihazı.",
+      "asset": "pm",
+      "image": "./img/dev-cover/pm.webp",
+      "example": {
+        "de": "Der Leuchtballon dient der Beleuchtung.",
+        "en": "The balloon light provides lighting.",
+        "tr": "Balon aydınlatma ışık sağlar."
+      }
+    },
+    "Mastwurf": {
+      "de": "Bezeichnung für einen Befestigungsknoten; Varianten und Eignung sind zu beachten.",
+      "en": "Name of a fastening hitch; variants and suitability matter.",
+      "tr": "Bir bağlama düğümünün adı; türü ve uygunluğu ayrıca değerlendirilir.",
+      "asset": "k:mast",
+      "image": "./img/kn-preview/mast.svg",
+      "example": {
+        "de": "Im Unterricht erkennen wir den Mastwurf.",
+        "en": "In class we identify the clove hitch.",
+        "tr": "Derste kazık bağını tanıyoruz."
+      }
+    },
+    "Achterknoten": {
+      "de": "Knoten mit charakteristischer Achterform; es gibt verschiedene Anwendungen.",
+      "en": "Knot with a characteristic figure-eight shape; applications vary.",
+      "tr": "Sekiz biçimli düğüm; farklı kullanım türleri bulunur.",
+      "asset": "k:acht",
+      "image": "./img/kn-preview/acht.svg",
+      "example": {
+        "de": "Der Achterknoten ist im Knotenverzeichnis aufgeführt.",
+        "en": "The figure-eight knot is listed in the knot catalogue.",
+        "tr": "Sekizli düğüm düğüm kataloğunda yer alıyor."
+      }
+    },
+    "Palstek": {
+      "de": "Knoten, der eine feste Schlaufe bildet.",
+      "en": "Knot that forms a fixed loop.",
+      "tr": "Sabit bir ilmek oluşturan bağ.",
+      "asset": "k:pal",
+      "image": "./img/kn-preview/pal.svg",
+      "example": {
+        "de": "Der Palstek ist ein Knoten mit einer festen Schlaufe.",
+        "en": "A bowline is a knot with a fixed loop.",
+        "tr": "İzbarço bağı sabit halkalı bir düğümdür."
+      }
+    },
+    "Zimmermannsschlag": {
+      "de": "Befestigungsschlag, der insbesondere mit Holz in Verbindung steht.",
+      "en": "Fastening hitch commonly associated with timber.",
+      "tr": "Özellikle ahşapla ilişkili bir bağlama düğümü.",
+      "asset": "k:zimm",
+      "image": "./img/kn-preview/zimm.svg",
+      "example": {
+        "de": "Der Zimmermannsschlag ist heute unser Lernthema.",
+        "en": "The timber hitch is today's learning topic.",
+        "tr": "Bugünkü konumuz kütük bağıdır."
+      }
+    },
+    "Kreuzbund (mit Rosette)": {
+      "de": "Bezeichnung für eine Verbindung von sich kreuzenden Hölzern mit einer Leine; Rosette bezeichnet die Abschlussvariante.",
+      "en": "Name of a rope lashing for crossing timbers; rosette refers to the finishing variant.",
+      "tr": "Kesişen ahşapların halatla bağlanması; rozet bitiriş türünü ifade eder.",
+      "asset": "k:kreuz",
+      "image": "./img/kn-preview/kreuz.svg",
+      "example": {
+        "de": "Wir besprechen den Kreuzbund mit Rosette im Unterricht.",
+        "en": "We discuss the square lashing with a slipped finish in class.",
+        "tr": "Derste rozetli çapraz bağı ele alıyoruz."
+      }
+    },
+    "Dreibockbund": {
+      "de": "Bezeichnung für eine Leinenverbindung an drei Hölzern eines Dreibocks.",
+      "en": "Name of a rope lashing connecting three tripod poles.",
+      "tr": "Üç ayaklı yapının üç ahşabını birleştiren halat bağının adı.",
+      "asset": "k:dreib",
+      "image": "./img/kn-preview/dreib.svg",
+      "example": {
+        "de": "Wir besprechen den Dreibockbund im Unterricht.",
+        "en": "We discuss tripod lashing in class.",
+        "tr": "Derste üç ayak bağını ele alıyoruz."
+      }
+    },
+    "Leine": {
+      "de": "Flexibles, längliches Verbindungsmittel; Bauart und Eignung unterscheiden sich.",
+      "en": "Flexible elongated connecting medium; construction and suitability vary.",
+      "tr": "Esnek uzun bağlantı elemanı; yapısı ve uygunluğu değişir.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Leine liegt auf dem Tisch.",
+        "en": "The rope is on the table.",
+        "tr": "Halat masada."
+      }
+    },
+    "Schlaufe": {
+      "de": "Bogen einer Leine, der eine Öffnung bildet.",
+      "en": "A bend in a line forming an opening.",
+      "tr": "Halatın açıklık oluşturan kıvrımı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Schlaufe ist auf der Zeichnung markiert.",
+        "en": "The loop is marked in the drawing.",
+        "tr": "Halka çizimde işaretli."
+      }
+    },
+    "Karabiner": {
+      "de": "Verbindungselement mit einem beweglichen Verschluss.",
+      "en": "Connector with a movable gate.",
+      "tr": "Açılır kapısı olan bağlantı elemanı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Karabiner hat eine Kennzeichnung.",
+        "en": "The carabiner has a marking.",
+        "tr": "Karabinanın bir işareti var."
+      }
+    },
+    "Rundschlinge": {
+      "de": "Geschlossenes flexibles Anschlagmittel in Ringform.",
+      "en": "Closed flexible lifting sling in a loop shape.",
+      "tr": "Halka biçimli esnek yük bağlama sapanı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Rundschlinge hat ein Etikett.",
+        "en": "The round sling has a label.",
+        "tr": "Yuvarlak sapanın etiketi var."
+      }
+    },
+    "Bandschlinge": {
+      "de": "Schlinge aus textilem Band.",
+      "en": "Sling made of textile webbing.",
+      "tr": "Dokuma şeritten yapılan sapan.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Bandschlinge besteht aus textilem Bandmaterial.",
+        "en": "The webbing sling is made of textile webbing.",
+        "tr": "Şerit sapan dokuma malzemeden oluşur."
+      }
+    },
+    "Schutzhelm": {
+      "de": "Kopfschutz gegen bestimmte mechanische Gefährdungen.",
+      "en": "Head protection against certain mechanical hazards.",
+      "tr": "Belirli mekanik tehlikelere karşı baş koruyucusu.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Schutzhelm gehört zur Schutzausrüstung.",
+        "en": "The safety helmet is part of the protective equipment.",
+        "tr": "Koruyucu kask kişisel koruyucu donanıma dahildir."
+      }
+    },
+    "Schutzbrille": {
+      "de": "Persönliche Schutzausrüstung für die Augen.",
+      "en": "Personal protective equipment for the eyes.",
+      "tr": "Gözler için kişisel koruyucu donanım.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Meine Schutzbrille liegt in der Tasche.",
+        "en": "My safety glasses are in the bag.",
+        "tr": "Koruyucu gözlüğüm çantada."
+      }
+    },
+    "Gehörschutz": {
+      "de": "Schutzausrüstung zur Verringerung der Lärmbelastung.",
+      "en": "Protective equipment to reduce noise exposure.",
+      "tr": "Gürültü maruziyetini azaltan koruyucu donanım.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Gehörschutz schützt das Gehör vor Lärm.",
+        "en": "Hearing protection protects hearing from noise.",
+        "tr": "İşitme koruyucusu kulağı gürültüye karşı korur."
+      }
+    },
+    "Gefahr": {
+      "de": "Mögliche Ursache eines Schadens.",
+      "en": "Potential source of harm.",
+      "tr": "Zarara neden olabilecek kaynak.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Gefahr ist noch nicht genau bekannt.",
+        "en": "The hazard is not yet fully understood.",
+        "tr": "Tehlike henüz tam olarak bilinmiyor."
+      }
+    },
+    "Risiko": {
+      "de": "Bewertung von Wahrscheinlichkeit und möglichen Folgen eines Schadens.",
+      "en": "Assessment of likelihood and possible consequences of harm.",
+      "tr": "Zararın olasılığı ve olası sonuçlarının değerlendirilmesi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Wir besprechen das Risiko im Team.",
+        "en": "We discuss the risk as a team.",
+        "tr": "Riski ekipçe değerlendiriyoruz."
+      }
+    },
+    "Beinaheunfall": {
+      "de": "Ereignis, bei dem ein Schaden knapp vermieden wurde.",
+      "en": "Event in which harm was narrowly avoided.",
+      "tr": "Zararın kıl payı önlendiği olay.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Beinaheunfall wird dokumentiert.",
+        "en": "The near miss is documented.",
+        "tr": "Ramak kala olay kayda alınıyor."
+      }
+    },
+    "Funkgerät": {
+      "de": "Gerät zum Senden und Empfangen von Funksignalen.",
+      "en": "Device for transmitting and receiving radio signals.",
+      "tr": "Radyo sinyali gönderen ve alan cihaz.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Das Funkgerät liegt auf dem Tisch.",
+        "en": "The radio is on the table.",
+        "tr": "Telsiz masada."
+      }
+    },
+    "Funkrufname": {
+      "de": "Kennung einer Funkstelle im jeweiligen Kommunikationssystem.",
+      "en": "Identifier of a radio station in its communication system.",
+      "tr": "Haberleşme sisteminde telsiz istasyonunu tanımlayan çağrı adı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Funkrufname steht in der Übungsunterlage.",
+        "en": "The radio call sign is in the exercise material.",
+        "tr": "Telsiz çağrı adı eğitim dokümanında."
+      }
+    },
+    "Rückmeldung": {
+      "de": "Information über Beobachtungen, Ergebnisse oder den Stand eines Auftrags.",
+      "en": "Information about observations, results or task status.",
+      "tr": "Gözlem, sonuç veya görev durumuna ilişkin geri bildirim.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Rückmeldung enthält eine Beobachtung.",
+        "en": "The feedback report contains an observation.",
+        "tr": "Geri bildirim bir gözlem içeriyor."
+      }
+    },
+    "Lagebild": {
+      "de": "Zusammengeführte Darstellung der bekannten Informationen über eine Lage.",
+      "en": "Combined representation of known information about a situation.",
+      "tr": "Bir duruma ilişkin bilinen bilgilerin birleştirilmiş görünümü.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Das Lagebild enthält noch offene Fragen.",
+        "en": "The situation picture still has unanswered questions.",
+        "tr": "Durum tablosunda henüz yanıtlanmamış sorular var."
+      }
+    },
+    "Einsatzstelle": {
+      "de": "Ort, an dem ein Einsatz stattfindet.",
+      "en": "Location where an operation takes place.",
+      "tr": "Müdahalenin yürütüldüğü yer.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Einsatzstelle ist auf der Karte markiert.",
+        "en": "The incident site is marked on the map.",
+        "tr": "Olay yeri haritada işaretli."
+      }
+    },
+    "Pegel": {
+      "de": "Messstelle oder Messwert zur Beschreibung eines Wasserstands, je nach Kontext.",
+      "en": "Gauge or gauge reading describing water level, depending on context.",
+      "tr": "Bağlama göre su seviyesi ölçüm noktası veya ölçüm değeri.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Pegel wird regelmäßig abgelesen.",
+        "en": "The gauge is read regularly.",
+        "tr": "Su seviyesi göstergesi düzenli okunuyor."
+      }
+    },
+    "Hochwasser": {
+      "de": "Über das gewöhnliche Niveau gestiegener Wasserstand.",
+      "en": "Water level that has risen above its usual level.",
+      "tr": "Olağan seviyesinin üzerine yükselmiş su seviyesi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Hochwasser ist das Thema des heutigen Trainings.",
+        "en": "Flooding is today's training topic.",
+        "tr": "Bugünkü eğitimin konusu taşkın."
+      }
+    },
+    "Strömung": {
+      "de": "Gerichtete Bewegung von Wasser oder einem anderen Fluid.",
+      "en": "Directed movement of water or another fluid.",
+      "tr": "Su veya başka bir akışkanın yönlü hareketi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Strömung ist vom Ufer aus sichtbar.",
+        "en": "The current is visible from the bank.",
+        "tr": "Akıntı kıyıdan görülüyor."
+      }
+    },
+    "Strahlrohr": {
+      "de": "Gerät zur gezielten Abgabe von Lösch- oder Betriebswasser.",
+      "en": "Device for directing the discharge of firefighting or service water.",
+      "tr": "Söndürme veya kullanım suyunu yönlendirerek veren lans.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Das Strahlrohr ist ein Teil der Wassertechnik.",
+        "en": "The nozzle is part of the water-handling equipment.",
+        "tr": "Su lansı su ekipmanlarının bir parçasıdır."
+      }
+    },
+    "Tauchpumpe": {
+      "de": "Pumpe, deren Bauart für das Eintauchen in die zu fördernde Flüssigkeit vorgesehen ist.",
+      "en": "Pump designed to be immersed in the liquid being pumped.",
+      "tr": "Pompalanacak sıvının içine daldırılmak üzere tasarlanmış pompa.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Tauchpumpe befindet sich im Gerätefach.",
+        "en": "The submersible pump is in the equipment compartment.",
+        "tr": "Dalgıç pompa ekipman bölmesinde."
+      }
+    },
+    "Schlauchbrücke": {
+      "de": "Schutzelement zum Überqueren verlegter Schläuche.",
+      "en": "Protective element allowing passage over laid hoses.",
+      "tr": "Döşenmiş hortumların üzerinden geçişe yardımcı koruyucu eleman.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Schlauchbrücke ist im Materialverzeichnis aufgeführt.",
+        "en": "The hose bridge is listed in the equipment inventory.",
+        "tr": "Hortum köprüsü ekipman listesinde yer alıyor."
+      }
+    },
+    "Schwerpunkt": {
+      "de": "Punkt, in dem die Gewichtskraft eines Körpers näherungsweise zusammengefasst werden kann.",
+      "en": "Point at which the weight of a body can approximately be treated as acting.",
+      "tr": "Bir cismin ağırlık kuvvetinin yaklaşık olarak toplandığı kabul edilen nokta.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Schwerpunkt ist in der Skizze markiert.",
+        "en": "The centre of gravity is marked in the sketch.",
+        "tr": "Ağırlık merkezi krokide işaretli."
+      }
+    },
+    "Tragfähigkeit": {
+      "de": "Zulässige Belastbarkeit unter festgelegten Bedingungen.",
+      "en": "Permissible load capacity under specified conditions.",
+      "tr": "Belirlenmiş koşullardaki izin verilen yük taşıma kapasitesi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Tragfähigkeit steht in den Herstellerangaben.",
+        "en": "The load-bearing capacity is stated in the manufacturer's specifications.",
+        "tr": "Taşıma kapasitesi üretici bilgilerinde belirtilir."
+      }
+    },
+    "Einsatznachbesprechung": {
+      "de": "Gemeinsame Reflexion über Verlauf, Erfahrungen und Erkenntnisse eines Einsatzes.",
+      "en": "Joint reflection on an operation, experiences and lessons.",
+      "tr": "Müdahalenin gidişatı, deneyimler ve çıkarılan dersler üzerine ortak değerlendirme.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Bei der Einsatznachbesprechung sammeln wir Beobachtungen.",
+        "en": "During the debriefing we collect observations.",
+        "tr": "Görev sonrası değerlendirmede gözlemleri topluyoruz."
+      }
+    },
+    "Technisches Hilfswerk (THW)": {
+      "de": "Deutsche Bundesanstalt für technische Hilfe.",
+      "en": "German federal agency for technical assistance.",
+      "tr": "Teknik yardım sağlayan Alman federal kurumu.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Das Technische Hilfswerk ist eine Bundesanstalt.",
+        "en": "The THW is a federal agency.",
+        "tr": "THW federal bir kurumdur."
+      }
+    },
+    "Arbeitssicherheit": {
+      "de": "Maßnahmen zur Vermeidung arbeitsbedingter Unfälle.",
+      "en": "Measures to prevent work-related accidents.",
+      "tr": "İş kaynaklı kazaları önlemeye yönelik tedbirler.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Arbeitssicherheit ist Teil der Ausbildung.",
+        "en": "Occupational safety is part of training.",
+        "tr": "İş güvenliği eğitimin bir parçasıdır."
+      }
+    },
+    "Knoten": {
+      "de": "Durch Verschlingen einer Leine gebildete Verbindung oder Form.",
+      "en": "Connection or form made by interweaving rope.",
+      "tr": "Halatın kendi üzerinde veya başka bir halatla oluşturduğu bağlantı veya biçim.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Wir lernen verschiedene Knoten kennen.",
+        "en": "We learn to identify different knots.",
+        "tr": "Farklı düğümleri tanımayı öğreniyoruz."
+      }
+    },
+    "Holm": {
+      "de": "Seitliches tragendes Längselement einer Leiter.",
+      "en": "Load-bearing side rail of a ladder.",
+      "tr": "Merdivenin yan taşıyıcı dikmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Leiter hat zwei Holme.",
+        "en": "The ladder has two side rails.",
+        "tr": "Merdivenin iki yan dikmesi vardır."
+      }
+    },
+    "Strom": {
+      "de": "Gerichtete Bewegung elektrischer Ladungen.",
+      "en": "Directed movement of electric charge.",
+      "tr": "Elektrik yüklerinin yönlü hareketi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Strom wird in Ampere gemessen.",
+        "en": "Electric current is measured in amperes.",
+        "tr": "Elektrik akımı amperle ölçülür."
+      }
+    },
+    "Kettenbremse": {
+      "de": "Einrichtung zum Abbremsen der Sägekette.",
+      "en": "Device for braking the saw chain.",
+      "tr": "Testere zincirini frenleyen düzenek.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Kettenbremse ist in der Anleitung beschrieben.",
+        "en": "The chain brake is described in the manual.",
+        "tr": "Zincir freni kılavuzda açıklanmıştır."
+      }
+    },
+    "Last": {
+      "de": "Gegenstand oder Gewicht, das auf ein System wirkt.",
+      "en": "Object or weight acting on a system.",
+      "tr": "Bir sisteme etki eden nesne veya ağırlık.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Last ist in der Zeichnung dargestellt.",
+        "en": "The load is shown in the drawing.",
+        "tr": "Yük çizimde gösterilmiştir."
+      }
+    },
+    "Sandsäcke": {
+      "de": "Mit Sand gefüllte Säcke, etwa für den Hochwasserschutz.",
+      "en": "Bags filled with sand, for example for flood protection.",
+      "tr": "Örneğin taşkın korumasında kullanılan kum dolu torbalar.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Sandsäcke liegen im Lager.",
+        "en": "The sandbags are in storage.",
+        "tr": "Kum torbaları depoda."
+      }
+    },
+    "Erkundung": {
+      "de": "Systematisches Sammeln von Informationen über eine Lage.",
+      "en": "Systematic gathering of information about a situation.",
+      "tr": "Bir durum hakkında sistemli bilgi toplama.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Erkundung liefert Informationen zur Lage.",
+        "en": "Reconnaissance provides information about the situation.",
+        "tr": "Keşif durum hakkında bilgi sağlar."
+      }
+    },
+    "Rettung": {
+      "de": "Befreiung aus einer Gefahrensituation.",
+      "en": "Rescue from a hazardous situation.",
+      "tr": "Tehlikeli bir durumdan kurtarma.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Rettung ist Gegenstand der Übung.",
+        "en": "Rescue is the subject of the exercise.",
+        "tr": "Kurtarma alıştırmanın konusu."
+      }
+    },
+    "Einsatzbereitschaft": {
+      "de": "Zustand der Vorbereitung auf einen möglichen Einsatz.",
+      "en": "State of preparedness for a possible deployment.",
+      "tr": "Olası bir göreve hazırlık durumu.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Einsatzbereitschaft ist Thema der Besprechung.",
+        "en": "Preparedness is the topic of the meeting.",
+        "tr": "Göreve hazırlık toplantının konusu."
+      }
+    },
+    "Arbeitsschutz": {
+      "de": "Schutz von Sicherheit und Gesundheit bei der Arbeit.",
+      "en": "Protection of safety and health at work.",
+      "tr": "İş sırasında güvenlik ve sağlığın korunması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Arbeitsschutz umfasst Sicherheit und Gesundheit.",
+        "en": "Occupational protection covers safety and health.",
+        "tr": "İş sağlığı ve güvenliği, sağlık ve güvenliği kapsar."
+      }
+    },
+    "Bundesanstalt": {
+      "de": "Einrichtung auf Ebene des deutschen Bundes.",
+      "en": "Institution at German federal level.",
+      "tr": "Almanya federal düzeyinde bir kurum.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Das THW ist eine Bundesanstalt.",
+        "en": "THW is a federal agency.",
+        "tr": "THW federal bir kurumdur."
+      }
+    },
+    "Gesundheitsschutz": {
+      "de": "Maßnahmen zur Vermeidung gesundheitlicher Schäden.",
+      "en": "Measures to prevent harm to health.",
+      "tr": "Sağlık zararlarını önleyici tedbirler.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Gesundheitsschutz ist ein Ausbildungsziel.",
+        "en": "Health protection is a training objective.",
+        "tr": "Sağlığın korunması bir eğitim hedefidir."
+      }
+    },
+    "Halbschlag": {
+      "de": "Ein Leinenumschlag mit einer Verschlingung; genaue Form siehe Fachunterricht.",
+      "en": "A rope turn with an interlacing; consult technical training for the precise form.",
+      "tr": "Halatın dolanmasıyla oluşan bağ elemanı; kesin biçim teknik eğitimde gösterilir.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Halbschlag wird in der Knotenlektion gezeigt.",
+        "en": "The rope turn is shown in the knot lesson.",
+        "tr": "Halat dolaması düğüm dersinde gösterilir."
+      }
+    },
+    "Sprosse": {
+      "de": "Querverbindung einer Leiter, auf die man tritt.",
+      "en": "Crosspiece of a ladder used as a step.",
+      "tr": "Merdivende üzerine basılan yatay basamak.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Sprosse verbindet die Holme.",
+        "en": "The rung connects the side rails.",
+        "tr": "Basamak yan dikmeleri birbirine bağlar."
+      }
+    },
+    "Spannung": {
+      "de": "Elektrische Potentialdifferenz, gemessen in Volt.",
+      "en": "Electrical potential difference measured in volts.",
+      "tr": "Volt ile ölçülen elektriksel potansiyel farkı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Spannung wird in Volt angegeben.",
+        "en": "Voltage is expressed in volts.",
+        "tr": "Gerilim volt olarak belirtilir."
+      }
+    },
+    "Sägekette": {
+      "de": "Umlaufende Kette mit Schneidgliedern an einer Motorsäge.",
+      "en": "Moving chain with cutting links on a chainsaw.",
+      "tr": "Motorlu testerede kesici halkalardan oluşan hareketli zincir.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Sägekette gehört zur Motorsäge.",
+        "en": "The saw chain is part of the chainsaw.",
+        "tr": "Testere zinciri motorlu testerenin parçasıdır."
+      }
+    },
+    "Zahnstangenwinde": {
+      "de": "Mechanisches Hebegerät mit Zahnstange.",
+      "en": "Mechanical lifting device with a toothed rack.",
+      "tr": "Dişli kremayerli mekanik kaldırma düzeneği.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Zahnstangenwinde wird im Gerätekatalog erklärt.",
+        "en": "The rack jack is explained in the equipment catalogue.",
+        "tr": "Kremayerli kriko cihaz kataloğunda açıklanıyor."
+      }
+    },
+    "Überschwemmung": {
+      "de": "Bedeckung normalerweise trockener Flächen durch Wasser.",
+      "en": "Water covering normally dry land.",
+      "tr": "Normalde kuru olan alanların suyla kaplanması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Überschwemmung ist auf dem Foto zu sehen.",
+        "en": "The inundation is visible in the photograph.",
+        "tr": "Su baskını fotoğrafta görülüyor."
+      }
+    },
+    "Lage": {
+      "de": "Gesamtheit der bekannten Umstände einer Situation.",
+      "en": "Set of known circumstances of a situation.",
+      "tr": "Bir duruma ilişkin bilinen koşulların bütünü.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Lage hat sich verändert.",
+        "en": "The situation has changed.",
+        "tr": "Durum değişti."
+      }
+    },
+    "Bergung": {
+      "de": "Im Einsatzkontext ein mehrdeutiger Begriff, etwa für das Bergen von Sachwerten oder Toten; organisationsabhängig.",
+      "en": "Context-dependent recovery, for example of property or deceased persons.",
+      "tr": "Bağlama göre malzeme veya hayatını kaybetmiş kişilerin çıkarılması; kuruma göre değişir.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Bedeutung von Bergung hängt vom Kontext ab.",
+        "en": "The meaning of recovery depends on context.",
+        "tr": "Bergung teriminin anlamı bağlama bağlıdır."
+      }
+    },
+    "Packliste": {
+      "de": "Liste der mitzunehmenden Gegenstände.",
+      "en": "List of items to pack.",
+      "tr": "Yanına alınacak eşyaların listesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Meine Packliste ist noch nicht vollständig.",
+        "en": "My packing list is not yet complete.",
+        "tr": "Eşya listem henüz tamamlanmadı."
+      }
+    },
+    "Risikomanagement": {
+      "de": "Systematischer Umgang mit Risiken.",
+      "en": "Systematic management of risks.",
+      "tr": "Risklerin sistemli biçimde yönetilmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Risikomanagement ist Teil der Planung.",
+        "en": "Risk management is part of planning.",
+        "tr": "Risk yönetimi planlamanın bir parçasıdır."
+      }
+    },
+    "Bevölkerungsschutz": {
+      "de": "In Deutschland Oberbegriff für Zivil- und Katastrophenschutz.",
+      "en": "In Germany, umbrella term for civil defence and disaster protection.",
+      "tr": "Almanya'da sivil savunma ve afet korumasını kapsayan üst kavram.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Bevölkerungsschutz umfasst mehrere Aufgabenbereiche.",
+        "en": "Civil protection encompasses several areas of responsibility.",
+        "tr": "Sivil koruma birden fazla görev alanını kapsar."
+      },
+      "sources": [
+        "https://www.bbk.bund.de/SharedDocs/Glossareintraege/DE/B/bevoelkerungsschutz.html"
+      ]
+    },
+    "Persönliche Schutzausstattung": {
+      "de": "Im Ausbildungskontext persönlich zugeordnete Schutzausstattung; konkrete Ausstattung richtet sich nach Vorgaben.",
+      "en": "Personal protective kit in the training context; actual equipment depends on rules.",
+      "tr": "Eğitim bağlamında kişiye tahsisli koruyucu donanım; kapsam kurallara bağlıdır.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die persönliche Schutzausstattung ist Thema des Unterrichts.",
+        "en": "Personal protective kit is a topic in the lesson.",
+        "tr": "Kişisel koruyucu donanım dersin konusudur."
+      }
+    },
+    "Schlag": {
+      "de": "Begriff für eine Leinenführung im Knotenkontext; genaue Form hängt von der Methode ab.",
+      "en": "Term for a rope turn in knot terminology; exact form depends on the method.",
+      "tr": "Düğüm terminolojisinde halat dolaması; kesin biçim yönteme bağlıdır.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Schlag ist in der Knotenskizze dargestellt.",
+        "en": "The rope turn is shown in the knot sketch.",
+        "tr": "Halat dolaması düğüm krokisinde gösterilmiştir."
+      }
+    },
+    "Anstellwinkel": {
+      "de": "Winkel, unter dem etwa eine Leiter aufgestellt ist.",
+      "en": "Angle at which, for example, a ladder is positioned.",
+      "tr": "Örneğin merdivenin yerleştirildiği açı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Anstellwinkel wird in der Skizze eingezeichnet.",
+        "en": "The angle of inclination is drawn in the sketch.",
+        "tr": "Yerleştirme açısı krokide çiziliyor."
+      }
+    },
+    "Leistung": {
+      "de": "Energieumsatz pro Zeiteinheit; Einheit Watt.",
+      "en": "Energy transferred per unit time, measured in watts.",
+      "tr": "Birim zamandaki enerji aktarımı; birimi watt.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Leistung wird in Watt angegeben.",
+        "en": "Power is expressed in watts.",
+        "tr": "Güç watt olarak belirtilir."
+      }
+    },
+    "Führungsschiene": {
+      "de": "Schiene, entlang der die Sägekette läuft.",
+      "en": "Bar along which the saw chain runs.",
+      "tr": "Testere zincirinin üzerinde hareket ettiği kılavuz pala.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Führungsschiene gehört zur Motorsäge.",
+        "en": "The guide bar is part of the chainsaw.",
+        "tr": "Kılavuz pala motorlu testerenin parçasıdır."
+      }
+    },
+    "Hydraulikheber": {
+      "de": "Hebegerät, das mit hydraulischem Druck arbeitet.",
+      "en": "Lifting device operated by hydraulic pressure.",
+      "tr": "Hidrolik basınçla çalışan kaldırma cihazı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Hydraulikheber liegt im Gerätefach.",
+        "en": "The hydraulic jack is in the equipment compartment.",
+        "tr": "Hidrolik kriko ekipman bölmesinde."
+      }
+    },
+    "Starkregen": {
+      "de": "Niederschlag mit hoher Intensität.",
+      "en": "Rainfall of high intensity.",
+      "tr": "Yüksek şiddette yağış.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Starkregen wird für die Region gemeldet.",
+        "en": "Heavy rain is reported for the region.",
+        "tr": "Bölge için şiddetli yağış bildiriliyor."
+      }
+    },
+    "Lagebeurteilung": {
+      "de": "Auswertung der verfügbaren Lageinformationen.",
+      "en": "Evaluation of available situation information.",
+      "tr": "Mevcut durum bilgilerinin değerlendirilmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Lagebeurteilung berücksichtigt neue Informationen.",
+        "en": "The situation assessment considers new information.",
+        "tr": "Durum değerlendirmesi yeni bilgileri dikkate alır."
+      }
+    },
+    "Technische Rettung": {
+      "de": "Rettung mit technischen Mitteln und Verfahren.",
+      "en": "Rescue using technical equipment and methods.",
+      "tr": "Teknik araç ve yöntemlerle kurtarma.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Technische Rettung ist ein Ausbildungsbereich.",
+        "en": "Technical rescue is a training area.",
+        "tr": "Teknik kurtarma bir eğitim alanıdır."
+      }
+    },
+    "Einsatzjacke": {
+      "de": "Jacke der für den Dienst vorgesehenen Bekleidung.",
+      "en": "Jacket intended for duty wear.",
+      "tr": "Görev kıyafeti olarak kullanılan ceket.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Meine Einsatzjacke hängt im Spind.",
+        "en": "My duty jacket is hanging in the locker.",
+        "tr": "Görev ceketim dolapta asılı."
+      }
+    },
+    "Vorsorge": {
+      "de": "Vorbereitende Maßnahmen zur Bewältigung möglicher Notlagen.",
+      "en": "Preparatory measures for possible emergencies.",
+      "tr": "Olası acil durumlara karşı hazırlık tedbirleri.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Vorsorge beginnt vor dem Ereignis.",
+        "en": "Preparedness starts before the event.",
+        "tr": "Hazırlık olaydan önce başlar."
+      }
+    },
+    "Zivilschutz": {
+      "de": "In Deutschland Schutz der Zivilbevölkerung vor kriegsbedingten Gefahren.",
+      "en": "In Germany, protection of civilians from war-related hazards.",
+      "tr": "Almanya'da sivil halkın savaş kaynaklı tehlikelerden korunması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Zivilschutz ist eine Aufgabe des Bundes.",
+        "en": "Civil defence is a federal responsibility in Germany.",
+        "tr": "Sivil savunma Almanya'da federal bir görevdir."
+      },
+      "sources": [
+        "https://www.bbk.bund.de/SharedDocs/Glossareintraege/DE/Z/zivilschutz.html"
+      ]
+    },
+    "PSA": {
+      "de": "Abkürzung für persönliche Schutzausrüstung.",
+      "en": "Abbreviation in German for personal protective equipment.",
+      "tr": "Kişisel koruyucu donanımın Almanca kısaltması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "PSA ist eine deutsche Abkürzung.",
+        "en": "PSA is a German abbreviation.",
+        "tr": "PSA Almanca bir kısaltmadır."
+      }
+    },
+    "Stich": {
+      "de": "Bezeichnung einer Leinenverbindung im deutschen Knotenvokabular; keine eindeutige englische Sammelübersetzung.",
+      "en": "German rope-connection term without a single universal English equivalent.",
+      "tr": "Almanca halat bağlantısı terimi; tek bir evrensel çevirisi yoktur.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Stich wird in der Ausbildung benannt.",
+        "en": "The rope connection is named in training.",
+        "tr": "Halat bağlantısının adı eğitimde belirtilir."
+      }
+    },
+    "Fußpunktsicherung": {
+      "de": "Sicherung des unteren Auflagepunkts, etwa einer Leiter.",
+      "en": "Securing the lower support point, for example of a ladder.",
+      "tr": "Örneğin merdivenin alt dayanak noktasının güvenceye alınması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Fußpunktsicherung ist Thema der Leiter-Ausbildung.",
+        "en": "Securing the lower support point is a ladder-training topic.",
+        "tr": "Alt dayanak noktasının güvenliği merdiven eğitiminin konusudur."
+      }
+    },
+    "Wechselstrom": {
+      "de": "Elektrischer Strom, dessen Richtung sich periodisch ändert.",
+      "en": "Electric current that periodically reverses direction.",
+      "tr": "Yönü periyodik olarak değişen elektrik akımı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Bei Wechselstrom ändert sich die Stromrichtung.",
+        "en": "With alternating current, the direction of current changes.",
+        "tr": "Alternatif akımda akım yönü değişir."
+      }
+    },
+    "Kettenspannung": {
+      "de": "Spannungszustand einer Kette, etwa einer Sägekette.",
+      "en": "Tension of a chain, for example a saw chain.",
+      "tr": "Örneğin testere zincirinin gerginlik durumu.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Kettenspannung wird im Handbuch beschrieben.",
+        "en": "Chain tension is described in the manual.",
+        "tr": "Zincir gerginliği kılavuzda açıklanır."
+      }
+    },
+    "Unterbau": {
+      "de": "Konstruktion oder Auflage unter einem Gegenstand.",
+      "en": "Structure or support beneath an object.",
+      "tr": "Bir nesnenin altındaki destek veya yapı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Unterbau ist in der Zeichnung zu sehen.",
+        "en": "The supporting structure is visible in the drawing.",
+        "tr": "Alt destek yapısı çizimde görülüyor."
+      }
+    },
+    "Wasserstand": {
+      "de": "Höhe einer Wasseroberfläche bezogen auf einen Bezugspunkt.",
+      "en": "Height of a water surface relative to a reference point.",
+      "tr": "Su yüzeyinin referans noktasına göre yüksekliği.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Wasserstand hat sich verändert.",
+        "en": "The water level has changed.",
+        "tr": "Su seviyesi değişti."
+      }
+    },
+    "Auftrag": {
+      "de": "Zugewiesene Aufgabe mit einem bestimmten Ziel.",
+      "en": "Assigned task with a defined objective.",
+      "tr": "Belirli bir hedefi olan verilen görev.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Auftrag ist noch nicht eindeutig formuliert.",
+        "en": "The task is not yet clearly worded.",
+        "tr": "Görev henüz açık biçimde ifade edilmedi."
+      }
+    },
+    "Suche": {
+      "de": "Gezieltes Suchen nach Personen, Gegenständen oder Informationen.",
+      "en": "Targeted search for people, objects or information.",
+      "tr": "Kişi, nesne veya bilgiye yönelik arama.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Suche ist Teil des Übungsszenarios.",
+        "en": "The search is part of the exercise scenario.",
+        "tr": "Arama eğitim senaryosunun bir parçasıdır."
+      }
+    },
+    "Einsatzhose": {
+      "de": "Hose der für den Dienst vorgesehenen Bekleidung.",
+      "en": "Trousers intended for duty wear.",
+      "tr": "Görev kıyafeti olarak kullanılan pantolon.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Einsatzhose gehört zur Dienstbekleidung.",
+        "en": "Duty trousers are part of the uniform.",
+        "tr": "Görev pantolonu görev kıyafetinin parçasıdır."
+      }
+    },
+    "Prävention": {
+      "de": "Maßnahmen zur Vermeidung von Schäden und unerwünschten Ereignissen.",
+      "en": "Measures to prevent harm and unwanted events.",
+      "tr": "Zararları ve istenmeyen olayları önleme tedbirleri.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Prävention ist ein wichtiges Lernziel.",
+        "en": "Prevention is an important learning objective.",
+        "tr": "Önleme önemli bir öğrenme hedefidir."
+      }
+    },
+    "Katastrophenschutz": {
+      "de": "In Deutschland Aufgabe insbesondere der Länder und Kommunen zur Bewältigung von Katastrophen.",
+      "en": "In Germany, disaster protection is primarily a responsibility of states and municipalities.",
+      "tr": "Almanya'da afetlerle mücadele esas olarak eyaletler ve yerel yönetimlerin görevidir.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Katastrophenschutz ist in Deutschland föderal organisiert.",
+        "en": "Disaster protection in Germany is organised on a federal basis.",
+        "tr": "Almanya'da afet koruması federal yapıda düzenlenir."
+      },
+      "sources": [
+        "https://www.bbk.bund.de/SharedDocs/Glossareintraege/DE/K/katastrophenschutz.html"
+      ]
+    },
+    "Schutzhandschuhe": {
+      "de": "Handschuhe zum Schutz vor bestimmten Gefährdungen; Schutzart ist entscheidend.",
+      "en": "Gloves protecting against specific hazards; protection type matters.",
+      "tr": "Belirli tehlikelere karşı koruyucu eldiven; koruma türü önemlidir.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Schutzhandschuhe haben eine Kennzeichnung.",
+        "en": "The protective gloves have a marking.",
+        "tr": "Koruyucu eldivenlerin bir işareti vardır."
+      }
+    },
+    "Bund": {
+      "de": "Leinenverbindung zur Verbindung von Bauteilen, etwa Hölzern.",
+      "en": "Rope lashing connecting structural elements such as timbers.",
+      "tr": "Örneğin ahşap parçaları birleştiren halat bağlantısı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Bund verbindet Bauteile mit einer Leine.",
+        "en": "The lashing connects structural elements with rope.",
+        "tr": "Bağ, yapı parçalarını halatla birleştirir."
+      }
+    },
+    "Kopfpunktsicherung": {
+      "de": "Sicherung des oberen Auflagepunkts, etwa einer Leiter.",
+      "en": "Securing the upper support point, for example of a ladder.",
+      "tr": "Örneğin merdivenin üst dayanak noktasının güvenceye alınması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Kopfpunktsicherung ist Thema der Leiter-Ausbildung.",
+        "en": "Securing the upper support point is a ladder-training topic.",
+        "tr": "Üst dayanak noktasının güvenliği merdiven eğitiminin konusudur."
+      }
+    },
+    "Auftragsklärung": {
+      "de": "Klärung von Ziel und Umfang einer Aufgabe.",
+      "en": "Clarifying the purpose and scope of a task.",
+      "tr": "Bir görevin amacını ve kapsamını netleştirme.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Auftragsklärung ist Teil der Besprechung.",
+        "en": "Task clarification is part of the briefing.",
+        "tr": "Görevi netleştirme brifingin bir parçasıdır."
+      }
+    },
+    "Empfangsbestätigung": {
+      "de": "Bestätigung, dass eine Nachricht angekommen ist.",
+      "en": "Confirmation that a message has been received.",
+      "tr": "Bir mesajın alındığının teyidi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Empfangsbestätigung liegt vor.",
+        "en": "The acknowledgement has been received.",
+        "tr": "Alındı teyidi mevcut."
+      }
+    },
+    "Sprachverständlichkeit": {
+      "de": "Verständlichkeit gesprochener Sprache.",
+      "en": "How clearly spoken language can be understood.",
+      "tr": "Konuşulan dilin ne kadar anlaşılır olduğu.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Sprachverständlichkeit ist schlecht.",
+        "en": "Speech intelligibility is poor.",
+        "tr": "Konuşmanın anlaşılabilirliği düşük."
+      }
+    },
+    "Hintergrundgeräusch": {
+      "de": "Geräusch, das zusätzlich zur eigentlichen Mitteilung hörbar ist.",
+      "en": "Sound heard in addition to the intended message.",
+      "tr": "Asıl mesajın yanında duyulan ses.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Ein Hintergrundgeräusch erschwert das Verstehen.",
+        "en": "Background noise makes understanding difficult.",
+        "tr": "Arka plan gürültüsü anlamayı zorlaştırıyor."
+      }
+    },
+    "Unterbrechung": {
+      "de": "Vorübergehende Unterbrechung eines Ablaufs oder Gesprächs.",
+      "en": "A temporary break in a process or conversation.",
+      "tr": "Bir sürecin veya konuşmanın geçici olarak kesilmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Das Gespräch hatte eine kurze Unterbrechung.",
+        "en": "There was a brief interruption in the conversation.",
+        "tr": "Konuşmada kısa bir kesinti oldu."
+      }
+    },
+    "Nachrichteneingang": {
+      "de": "Eingang einer schriftlichen oder gesprochenen Mitteilung.",
+      "en": "Receipt of a written or spoken message.",
+      "tr": "Yazılı veya sözlü bir mesajın ulaşması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Nachrichteneingang wurde dokumentiert.",
+        "en": "Receipt of the message was documented.",
+        "tr": "Mesajın ulaştığı kaydedildi."
+      }
+    },
+    "Meldeweg": {
+      "de": "Vorgesehener Weg für die Weitergabe einer Meldung.",
+      "en": "Designated route for passing on a report.",
+      "tr": "Bir bildirimin iletilmesi için belirlenen yol.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Meldeweg wird in der Einweisung erläutert.",
+        "en": "The reporting channel is explained during the briefing.",
+        "tr": "Bildirim kanalı bilgilendirmede açıklanıyor."
+      }
+    },
+    "Ansprechpartner": {
+      "de": "Person, an die man sich mit einer Frage wenden kann.",
+      "en": "Person to contact with a question.",
+      "tr": "Bir soru için başvurulabilecek kişi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Ansprechpartner ist bekannt.",
+        "en": "The point of contact is known.",
+        "tr": "İrtibat kişisi biliniyor."
+      }
+    },
+    "Informationsquelle": {
+      "de": "Person, Dokument oder anderes Medium, aus dem eine Information stammt.",
+      "en": "Person, document or other medium from which information originates.",
+      "tr": "Bilginin geldiği kişi, belge veya başka kaynak.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Informationsquelle wurde genannt.",
+        "en": "The source of information was identified.",
+        "tr": "Bilgi kaynağı belirtildi."
+      }
+    },
+    "Gesprächsnotiz": {
+      "de": "Kurze schriftliche Aufzeichnung eines Gesprächsinhalts.",
+      "en": "Brief written record of a conversation.",
+      "tr": "Bir görüşmenin içeriğine ilişkin kısa yazılı kayıt.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Gesprächsnotiz enthält zwei Fragen.",
+        "en": "The conversation note contains two questions.",
+        "tr": "Görüşme notunda iki soru var."
+      }
+    },
+    "Gerätefach": {
+      "de": "Abteil zur Unterbringung von Geräten.",
+      "en": "Compartment used to store equipment.",
+      "tr": "Cihazların yerleştirildiği bölme.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Tasche liegt im Gerätefach.",
+        "en": "The bag is in the equipment compartment.",
+        "tr": "Çanta ekipman bölmesinde."
+      }
+    },
+    "Materialausgabe": {
+      "de": "Ausgabe von Material an berechtigte Empfänger.",
+      "en": "Distribution of supplies to authorised recipients.",
+      "tr": "Malzemenin yetkili alıcılara verilmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Materialausgabe ist dokumentiert.",
+        "en": "The supply issue is documented.",
+        "tr": "Malzeme teslimi kaydedilmiş."
+      }
+    },
+    "Materialrückgabe": {
+      "de": "Rückführung ausgegebenen Materials.",
+      "en": "Return of previously issued supplies.",
+      "tr": "Teslim alınan malzemenin geri verilmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Materialrückgabe ist abgeschlossen.",
+        "en": "The supply return is complete.",
+        "tr": "Malzeme iadesi tamamlandı."
+      }
+    },
+    "Bestandsaufnahme": {
+      "de": "Erfassung des vorhandenen Bestands.",
+      "en": "Recording the stock that is present.",
+      "tr": "Mevcut stokun tespit edilmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Bestandsaufnahme findet morgen statt.",
+        "en": "Stocktaking takes place tomorrow.",
+        "tr": "Envanter sayımı yarın yapılacak."
+      }
+    },
+    "Lagerplatz": {
+      "de": "Ort, an dem Material gelagert wird.",
+      "en": "Place where supplies are stored.",
+      "tr": "Malzemenin depolandığı yer.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Lagerplatz ist gekennzeichnet.",
+        "en": "The storage location is marked.",
+        "tr": "Depolama yeri işaretlenmiş."
+      }
+    },
+    "Transportweg": {
+      "de": "Weg, auf dem Personen oder Güter transportiert werden.",
+      "en": "Route used to transport people or goods.",
+      "tr": "Kişilerin veya yüklerin taşındığı güzergâh.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Transportweg ist auf der Karte eingezeichnet.",
+        "en": "The transport route is marked on the map.",
+        "tr": "Taşıma güzergâhı haritada işaretli."
+      }
+    },
+    "Lieferschein": {
+      "de": "Dokument mit Angaben zu einer Lieferung.",
+      "en": "Document containing details of a delivery.",
+      "tr": "Bir teslimata ilişkin bilgileri içeren belge.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Lieferschein liegt bei den Unterlagen.",
+        "en": "The delivery note is with the documents.",
+        "tr": "Teslimat belgesi evrakların arasında."
+      }
+    },
+    "Materialkennzeichnung": {
+      "de": "Kennzeichnung zur Identifikation von Material.",
+      "en": "Marking used to identify materials.",
+      "tr": "Malzemeyi tanımlamak için kullanılan işaret.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Materialkennzeichnung ist lesbar.",
+        "en": "The material identification marking is legible.",
+        "tr": "Malzeme işaretlemesi okunabiliyor."
+      }
+    },
+    "Geräteverzeichnis": {
+      "de": "Verzeichnis vorhandener Geräte.",
+      "en": "Register of available equipment.",
+      "tr": "Mevcut ekipmanların kayıt listesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Das Geräteverzeichnis wurde aktualisiert.",
+        "en": "The equipment register was updated.",
+        "tr": "Ekipman kayıt listesi güncellendi."
+      }
+    },
+    "Übergabeprotokoll": {
+      "de": "Schriftliche Aufzeichnung einer Übergabe.",
+      "en": "Written record of a handover.",
+      "tr": "Teslim veya görev devrinin yazılı kaydı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Das Übergabeprotokoll ist vollständig.",
+        "en": "The handover record is complete.",
+        "tr": "Devir tutanağı eksiksiz."
+      }
+    },
+    "Erfahrungsaustausch": {
+      "de": "Gegenseitige Weitergabe von Erfahrungen.",
+      "en": "Mutual sharing of experience.",
+      "tr": "Deneyimlerin karşılıklı paylaşılması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Erfahrungsaustausch gehört zur Nachbesprechung.",
+        "en": "Sharing experience is part of the debriefing.",
+        "tr": "Deneyim paylaşımı son değerlendirmenin bir parçasıdır."
+      }
+    },
+    "Lernzielkontrolle": {
+      "de": "Überprüfung, ob ein Lernziel erreicht wurde.",
+      "en": "Assessment of whether a learning objective was achieved.",
+      "tr": "Bir öğrenme hedefine ulaşılıp ulaşılmadığının değerlendirilmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Lernzielkontrolle folgt auf die Übung.",
+        "en": "The learning objective assessment follows the exercise.",
+        "tr": "Öğrenme hedefi değerlendirmesi alıştırmayı takip eder."
+      }
+    },
+    "Sprachmittlung": {
+      "de": "Vermittlung von Inhalten zwischen verschiedenen Sprachen.",
+      "en": "Conveying content between different languages.",
+      "tr": "İçeriğin farklı diller arasında aktarılması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Sprachmittlung erleichtert den Austausch.",
+        "en": "Language mediation facilitates communication.",
+        "tr": "Dil aracılığı iletişimi kolaylaştırır."
+      }
+    },
+    "Beobachtungsfehler": {
+      "de": "Fehler bei der Wahrnehmung oder Erfassung einer Beobachtung.",
+      "en": "Error in perceiving or recording an observation.",
+      "tr": "Bir gözlemi algılama veya kaydetme hatası.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Beobachtungsfehler wurde besprochen.",
+        "en": "The observation error was discussed.",
+        "tr": "Gözlem hatası görüşüldü."
+      }
+    },
+    "Informationsüberlastung": {
+      "de": "Situation, in der die Menge an Informationen die Verarbeitung erschwert.",
+      "en": "Situation in which the amount of information makes processing difficult.",
+      "tr": "Bilgi miktarının bilgiyi işlemeyi zorlaştırdığı durum.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Informationsüberlastung kann das Verstehen erschweren.",
+        "en": "Information overload can make understanding difficult.",
+        "tr": "Aşırı bilgi yükü anlamayı zorlaştırabilir."
+      }
+    },
+    "Aufgabenverteilung": {
+      "de": "Zuordnung von Aufgaben zu Personen oder Gruppen.",
+      "en": "Allocation of tasks to people or groups.",
+      "tr": "Görevlerin kişi veya gruplara dağıtılması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Aufgabenverteilung wird besprochen.",
+        "en": "Task allocation is discussed.",
+        "tr": "Görev dağılımı görüşülüyor."
+      }
+    },
+    "Rollenverständnis": {
+      "de": "Verständnis der eigenen Rolle und der Rollen anderer Personen.",
+      "en": "Understanding one's own role and the roles of others.",
+      "tr": "Kendi rolünü ve diğer kişilerin rollerini anlama.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Das Rollenverständnis ist ein Lernziel.",
+        "en": "Understanding roles is a learning objective.",
+        "tr": "Rol anlayışı bir öğrenme hedefidir."
+      }
+    },
+    "Belastungsgrenze": {
+      "de": "Grenze, bis zu der eine Belastung toleriert werden kann; vom Kontext abhängig.",
+      "en": "Limit up to which strain can be tolerated; dependent on context.",
+      "tr": "Zorlanmanın tolere edilebildiği, bağlama bağlı sınır.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Belastungsgrenze ist individuell unterschiedlich.",
+        "en": "The limit of strain varies by individual.",
+        "tr": "Zorlanma sınırı kişiden kişiye değişir."
+      }
+    },
+    "Erholungspause": {
+      "de": "Unterbrechung einer Tätigkeit zur Erholung.",
+      "en": "Break from an activity for rest and recovery.",
+      "tr": "Dinlenmek için bir faaliyete verilen ara.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Erholungspause ist eingeplant.",
+        "en": "The rest break is scheduled.",
+        "tr": "Dinlenme molası planlandı."
+      }
+    },
+    "Lernfortschritt": {
+      "de": "Entwicklung des Wissens oder Könnens im Lernprozess.",
+      "en": "Development of knowledge or skill during learning.",
+      "tr": "Öğrenme sürecinde bilgi veya becerinin gelişmesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Lernfortschritt wird dokumentiert.",
+        "en": "Learning progress is documented.",
+        "tr": "Öğrenme ilerlemesi kaydediliyor."
+      }
+    },
+    "Materialanforderung": {
+      "de": "Anfrage nach benötigtem Material.",
+      "en": "Request for required supplies.",
+      "tr": "İhtiyaç duyulan malzemeler için talep.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Materialanforderung liegt vor.",
+        "en": "The request for supplies is available.",
+        "tr": "Malzeme talebi mevcut."
+      }
+    },
+    "Lagerort": {
+      "de": "Ort, an dem Material gelagert wird.",
+      "en": "Place where supplies are stored.",
+      "tr": "Malzemenin saklandığı yer.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Lagerort steht in der Liste.",
+        "en": "The storage location is in the list.",
+        "tr": "Depolama konumu listede yazıyor."
+      }
+    },
+    "Bestandsliste": {
+      "de": "Liste der vorhandenen Materialien.",
+      "en": "List of supplies in stock.",
+      "tr": "Mevcut malzemelerin listesi.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Wir vergleichen die Bestandsliste.",
+        "en": "We compare the stock list.",
+        "tr": "Stok listesini karşılaştırıyoruz."
+      }
+    },
+    "Fehlbestand": {
+      "de": "Fehlende Menge im Bestand.",
+      "en": "Missing quantity in stock.",
+      "tr": "Stoktaki eksik miktar.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Fehlbestand ist dokumentiert.",
+        "en": "The stock shortage is documented.",
+        "tr": "Stok eksiği kaydedildi."
+      }
+    },
+    "Verpackung": {
+      "de": "Hülle oder Behälter für ein Produkt.",
+      "en": "Wrapping or container for a product.",
+      "tr": "Bir ürünün ambalajı veya kabı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Verpackung ist beschädigt.",
+        "en": "The packaging is damaged.",
+        "tr": "Ambalaj hasarlı."
+      }
+    },
+    "Transportbehälter": {
+      "de": "Behälter für den Transport von Gegenständen.",
+      "en": "Container for transporting items.",
+      "tr": "Eşyaların taşınmasında kullanılan kap.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Transportbehälter ist leer.",
+        "en": "The transport container is empty.",
+        "tr": "Taşıma kabı boş."
+      }
+    },
+    "Beschriftung": {
+      "de": "Schriftliche Kennzeichnung eines Gegenstands.",
+      "en": "Written identification of an item.",
+      "tr": "Bir nesnenin yazılı olarak tanımlanması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Beschriftung ist lesbar.",
+        "en": "The label is readable.",
+        "tr": "Etiket okunaklı."
+      }
+    },
+    "Stückzahl": {
+      "de": "Anzahl einzelner Gegenstände.",
+      "en": "Number of individual items.",
+      "tr": "Tek tek nesnelerin sayısı.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Stückzahl stimmt nicht.",
+        "en": "The item count does not match.",
+        "tr": "Adet sayısı uyuşmuyor."
+      }
+    },
+    "Lieferumfang": {
+      "de": "Alle Bestandteile einer Lieferung.",
+      "en": "All items included in a delivery.",
+      "tr": "Bir teslimatın içerdiği tüm parçalar.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Lieferumfang steht im Dokument.",
+        "en": "The scope of delivery is in the document.",
+        "tr": "Teslimat kapsamı belgede yazıyor."
+      }
+    },
+    "Rückgabezeitpunkt": {
+      "de": "Zeitpunkt der Rückgabe eines Gegenstands.",
+      "en": "Time at which an item is returned.",
+      "tr": "Bir nesnenin iade edildiği zaman.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Rückgabezeitpunkt ist notiert.",
+        "en": "The return time is recorded.",
+        "tr": "İade zamanı not edildi."
+      }
+    },
+    "Abholort": {
+      "de": "Ort, an dem etwas abgeholt wird.",
+      "en": "Place where something is collected.",
+      "tr": "Bir şeyin teslim alındığı yer.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Der Abholort ist bekannt.",
+        "en": "The collection point is known.",
+        "tr": "Teslim alma noktası biliniyor."
+      }
+    },
+    "Zustandsbeschreibung": {
+      "de": "Beschreibung des Zustands eines Gegenstands.",
+      "en": "Description of the condition of an item.",
+      "tr": "Bir nesnenin durumunun açıklaması.",
+      "asset": null,
+      "image": null,
+      "example": {
+        "de": "Die Zustandsbeschreibung ist kurz.",
+        "en": "The condition description is brief.",
+        "tr": "Durum açıklaması kısa."
+      }
+    },
+    "Gesprächspartner": {
+      "de": "Person, mit der man spricht.",
+      "en": "Person one is speaking with.",
+      "tr": "Konuşulan kişi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Mein Gesprächspartner spricht langsam.",
+        "en": "My conversation partner speaks slowly.",
+        "tr": "Konuştuğum kişi yavaş konuşuyor."
+      }
+    },
+    "Rückversicherung": {
+      "de": "Erneutes Nachfragen, um ein Verständnis zu bestätigen.",
+      "en": "Asking again to confirm understanding.",
+      "tr": "Anlaşılan bilgiyi teyit etmek için yeniden sorma.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Ich bitte um Rückversicherung.",
+        "en": "I ask for confirmation.",
+        "tr": "Teyit istiyorum."
+      }
+    },
+    "Wortlaut": {
+      "de": "Genauer sprachlicher Inhalt einer Aussage.",
+      "en": "Exact words used in a statement.",
+      "tr": "Bir ifadenin kelimesi kelimesine içeriği.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Wortlaut steht im Protokoll.",
+        "en": "The exact wording is in the minutes.",
+        "tr": "İfadenin tam metni tutanakta yer alıyor."
+      }
+    },
+    "Verständnisfrage": {
+      "de": "Frage, die das eigene Verständnis klärt.",
+      "en": "Question used to clarify understanding.",
+      "tr": "Anlamayı netleştirmek için sorulan soru.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Ich habe eine Verständnisfrage.",
+        "en": "I have a comprehension question.",
+        "tr": "Anlamaya yönelik bir sorum var."
+      }
+    },
+    "Sprechtempo": {
+      "de": "Geschwindigkeit, mit der jemand spricht.",
+      "en": "Speed at which someone speaks.",
+      "tr": "Bir kişinin konuşma hızı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Das Sprechtempo ist für mich zu hoch.",
+        "en": "The speaking rate is too fast for me.",
+        "tr": "Konuşma hızı benim için çok yüksek."
+      }
+    },
+    "Aussprache": {
+      "de": "Art, wie Laute und Wörter gesprochen werden.",
+      "en": "Way sounds and words are spoken.",
+      "tr": "Seslerin ve kelimelerin söyleniş biçimi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Ich übe die Aussprache des Begriffs.",
+        "en": "I practise the pronunciation of the term.",
+        "tr": "Terimin telaffuzunu çalışıyorum."
+      }
+    },
+    "Abkürzung": {
+      "de": "Verkürzte Form eines Wortes oder Ausdrucks.",
+      "en": "Shortened form of a word or expression.",
+      "tr": "Bir kelimenin veya ifadenin kısaltılmış biçimi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Was bedeutet diese Abkürzung?",
+        "en": "What does this abbreviation mean?",
+        "tr": "Bu kısaltma ne anlama geliyor?"
+      }
+    },
+    "Ortsangabe": {
+      "de": "Information darüber, wo sich etwas befindet.",
+      "en": "Information about where something is located.",
+      "tr": "Bir şeyin nerede bulunduğuna ilişkin bilgi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Ortsangabe ist eindeutig.",
+        "en": "The location reference is clear.",
+        "tr": "Yer bilgisi açık ve net."
+      }
+    },
+    "Wiederholungsfrage": {
+      "de": "Frage, mit der um erneutes Sagen gebeten wird.",
+      "en": "Question asking someone to say something again.",
+      "tr": "Bir ifadenin yeniden söylenmesini isteyen soru.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Wiederholungsfrage hilft mir beim Lernen.",
+        "en": "The request to repeat helps me learn.",
+        "tr": "Tekrar istemek öğrenmeme yardımcı oluyor."
+      }
+    },
+    "Bestandsabgleich": {
+      "de": "Vergleich von erfasstem und tatsächlich vorhandenem Bestand.",
+      "en": "Comparison of recorded and actual stock.",
+      "tr": "Kayıtlı ve fiilî stok miktarlarının karşılaştırılması.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Der Bestandsabgleich ist dokumentiert.",
+        "en": "The stock reconciliation is documented.",
+        "tr": "Stok karşılaştırması belgelenmiş."
+      }
+    },
+    "Artikelnummer": {
+      "de": "Kennung eines Artikels im Verzeichnis.",
+      "en": "Identifier for an item in a register.",
+      "tr": "Bir listedeki ürünün tanımlayıcı numarası.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Artikelnummer steht auf dem Etikett.",
+        "en": "The item number is on the label.",
+        "tr": "Ürün numarası etikette yazıyor."
+      }
+    },
+    "Seriennummer": {
+      "de": "Individuelle Kennung eines einzelnen Produkts.",
+      "en": "Individual identifier of a particular product.",
+      "tr": "Tek bir ürüne ait özel tanımlayıcı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Seriennummer ist im Verzeichnis erfasst.",
+        "en": "The serial number is recorded in the register.",
+        "tr": "Seri numarası kayıt listesine işlenmiş."
+      }
+    },
+    "Inventarnummer": {
+      "de": "Kennung eines inventarisierten Gegenstands.",
+      "en": "Identifier of an inventoried item.",
+      "tr": "Envantere kayıtlı bir nesnenin tanımlayıcısı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Das Gerät hat eine Inventarnummer.",
+        "en": "The equipment has an inventory number.",
+        "tr": "Cihazın bir envanter numarası var."
+      }
+    },
+    "Mengeneinheit": {
+      "de": "Einheit, in der eine Menge angegeben wird.",
+      "en": "Unit in which a quantity is expressed.",
+      "tr": "Bir miktarın belirtildiği birim.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Mengeneinheit ist Stück.",
+        "en": "The unit of quantity is pieces.",
+        "tr": "Miktar birimi adettir."
+      }
+    },
+    "Bestandsänderung": {
+      "de": "Veränderung der erfassten oder vorhandenen Menge.",
+      "en": "Change in recorded or actual quantity.",
+      "tr": "Kayıtlı veya mevcut miktardaki değişim.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Bestandsänderung steht in der Liste.",
+        "en": "The stock change is in the list.",
+        "tr": "Stok değişikliği listede yer alıyor."
+      }
+    },
+    "Ausgabedatum": {
+      "de": "Datum, an dem Material ausgegeben wurde.",
+      "en": "Date on which supplies were issued.",
+      "tr": "Malzemenin teslim edildiği tarih.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Das Ausgabedatum ist eingetragen.",
+        "en": "The issue date has been entered.",
+        "tr": "Teslim tarihi kaydedilmiş."
+      }
+    },
+    "Rückgabedatum": {
+      "de": "Datum, an dem Material zurückgegeben wurde oder werden soll.",
+      "en": "Date on which supplies were or are to be returned.",
+      "tr": "Malzemenin iade edildiği veya edileceği tarih.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Das Rückgabedatum steht im Formular.",
+        "en": "The return date is on the form.",
+        "tr": "İade tarihi formda yazıyor."
+      }
+    },
+    "Materialliste": {
+      "de": "Übersicht über benötigte oder vorhandene Materialien.",
+      "en": "List of required or available materials.",
+      "tr": "Gerekli veya mevcut malzemelerin listesi.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Materialliste enthält drei Positionen.",
+        "en": "The materials list contains three items.",
+        "tr": "Malzeme listesi üç kalem içeriyor."
+      }
+    },
+    "Verpackungseinheit": {
+      "de": "Menge, die gemeinsam verpackt ist.",
+      "en": "Quantity packaged together.",
+      "tr": "Birlikte ambalajlanan miktar.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Verpackungseinheit enthält zehn Stück.",
+        "en": "The pack unit contains ten pieces.",
+        "tr": "Ambalaj biriminde on adet var."
+      }
+    },
+    "Gerätebezeichnung": {
+      "de": "Name oder Bezeichnung eines Geräts.",
+      "en": "Name or designation of a piece of equipment.",
+      "tr": "Bir cihazın adı veya tanımı.",
+      "asset": "",
+      "image": "",
+      "example": {
+        "de": "Die Gerätebezeichnung ist gut lesbar.",
+        "en": "The equipment designation is legible.",
+        "tr": "Cihaz adı kolayca okunabiliyor."
+      }
+    },
+    "Doppelstich": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Doppelstich. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: THW rope-joining knot for equal-diameter lines. The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Eş çaplı halatları birleştirme bağı (THW terimi). Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:doppel",
+      "image": "./img/kn-preview/doppel.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Doppelstich“.",
+        "en": "In training we discuss the term “THW rope-joining knot for equal-diameter lines”.",
+        "tr": "Eğitimde “Eş çaplı halatları birleştirme bağı (THW terimi)” terimini ele alıyoruz."
+      }
+    },
+    "Einfacher Ankerstich (LA 3.5)": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Einfacher Ankerstich (LA 3.5). Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Single anchor attachment (THW training module 3.5). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Tek ankraj bağı (THW eğitim bölümü 3.5). Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:einf",
+      "image": "./img/kn-preview/einf.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Einfacher Ankerstich (LA 3.5)“.",
+        "en": "In training we discuss the term “Single anchor attachment (THW training module 3.5)”.",
+        "tr": "Eğitimde “Tek ankraj bağı (THW eğitim bölümü 3.5)” terimini ele alıyoruz."
+      }
+    },
+    "Doppelter Ankerstich": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Doppelter Ankerstich. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Double anchor attachment (THW term). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Çift ankraj bağı (THW terimi). Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:anker",
+      "image": "./img/kn-preview/anker.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Doppelter Ankerstich“.",
+        "en": "In training we discuss the term “Double anchor attachment (THW term)”.",
+        "tr": "Eğitimde “Çift ankraj bağı (THW terimi)” terimini ele alıyoruz."
+      }
+    },
+    "Halbschlag und Schlag": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Halbschlag und Schlag. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Single and double wrap (THW context). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Tek ve çift dolama (THW bağlamı). Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:hs",
+      "image": "./img/kn-preview/hs.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Halbschlag und Schlag“.",
+        "en": "In training we discuss the term “Single and double wrap (THW context)”.",
+        "tr": "Eğitimde “Tek ve çift dolama (THW bağlamı)” terimini ele alıyoruz."
+      }
+    },
+    "Bockschnürbund": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Bockschnürbund. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Lashing for a trestle (THW term). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Ahşap destek ayağı bağlama bağı. Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:bock",
+      "image": "./img/kn-preview/bock.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Bockschnürbund“.",
+        "en": "In training we discuss the term “Lashing for a trestle (THW term)”.",
+        "tr": "Eğitimde “Ahşap destek ayağı bağlama bağı” terimini ele alıyoruz."
+      }
+    },
+    "Doppelter Hinterstich": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Doppelter Hinterstich. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Double sheet bend. The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Çift sancak bağı. Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:hint",
+      "image": "./img/kn-preview/hint.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Doppelter Hinterstich“.",
+        "en": "In training we discuss the term “Double sheet bend”.",
+        "tr": "Eğitimde “Çift sancak bağı” terimini ele alıyoruz."
+      }
+    },
+    "Schleuderbund": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Schleuderbund. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Lashing (THW-specific variant). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: THW'ye özgü bir ahşap bağlama çeşidi. Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:schl",
+      "image": "./img/kn-preview/schl.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Schleuderbund“.",
+        "en": "In training we discuss the term “Lashing (THW-specific variant)”.",
+        "tr": "Eğitimde “THW'ye özgü bir ahşap bağlama çeşidi” terimini ele alıyoruz."
+      }
+    },
+    "Bretttafelbund": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Bretttafelbund. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Board-panel lashing (THW term). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Tahta panel bağlama bağı. Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:bret",
+      "image": "./img/kn-preview/bret.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Bretttafelbund“.",
+        "en": "In training we discuss the term “Board-panel lashing (THW term)”.",
+        "tr": "Eğitimde “Tahta panel bağlama bağı” terimini ele alıyoruz."
+      }
+    },
+    "Wurfknoten": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Wurfknoten. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Throwing knot / weighted rope-end knot. The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Atış için halat ucunu ağırlaştıran düğüm. Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:wurf",
+      "image": "./img/kn-preview/wurf.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Wurfknoten“.",
+        "en": "In training we discuss the term “Throwing knot / weighted rope-end knot”.",
+        "tr": "Eğitimde “Atış için halat ucunu ağırlaştıran düğüm” terimini ele alıyoruz."
+      }
+    },
+    "Wickelbund": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Wickelbund. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Wrapping lashing (THW term). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Dolamalı ahşap bağlama bağı. Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:wick",
+      "image": "./img/kn-preview/wick.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Wickelbund“.",
+        "en": "In training we discuss the term “Wrapping lashing (THW term)”.",
+        "tr": "Eğitimde “Dolamalı ahşap bağlama bağı” terimini ele alıyoruz."
+      }
+    },
+    "Sackstich": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Sackstich. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Overhand knot / bend (depending on variant). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Basit düğüm / birleştirme bağı (varyanta göre). Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:sack",
+      "image": "./img/kn-preview/sack.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Sackstich“.",
+        "en": "In training we discuss the term “Overhand knot / bend (depending on variant)”.",
+        "tr": "Eğitimde “Basit düğüm / birleştirme bağı (varyanta göre)” terimini ele alıyoruz."
+      }
+    },
+    "Doppelter Hinterstich mit Halbschlag": {
+      "de": "Fachbezeichnung aus der vorhandenen Knoten-Lektion: Doppelter Hinterstich mit Halbschlag. Die Zeichnung dient der Orientierung; die konkrete Ausführung muss fachlich geprüft werden.",
+      "en": "Name from the existing knot lesson: Double sheet bend with securing wrap (THW term). The diagram is for orientation; the technique requires expert verification.",
+      "tr": "Mevcut düğüm dersindeki teknik ad: Emniyet dolamalı çift sancak bağı (THW terimi). Çizim tanıma amaçlıdır; uygulama uzman doğrulaması gerektirir.",
+      "asset": "k:hinth",
+      "image": "./img/kn-preview/hinth.svg",
+      "example": {
+        "de": "Im Ausbildungsdienst besprechen wir den Fachbegriff „Doppelter Hinterstich mit Halbschlag“.",
+        "en": "In training we discuss the term “Double sheet bend with securing wrap (THW term)”.",
+        "tr": "Eğitimde “Emniyet dolamalı çift sancak bağı (THW terimi)” terimini ele alıyoruz."
+      }
+    }
+  },
+  "addedTerms": [
+    "Gesprächspartner",
+    "Rückversicherung",
+    "Wortlaut",
+    "Verständnisfrage",
+    "Sprechtempo",
+    "Aussprache",
+    "Abkürzung",
+    "Ortsangabe",
+    "Wiederholungsfrage",
+    "Bestandsabgleich",
+    "Artikelnummer",
+    "Seriennummer",
+    "Inventarnummer",
+    "Mengeneinheit",
+    "Bestandsänderung",
+    "Ausgabedatum",
+    "Rückgabedatum",
+    "Materialliste",
+    "Verpackungseinheit",
+    "Gerätebezeichnung"
+  ],
+  "phrases": [
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Verstehen & Rückfragen",
+      "de": "Ich habe den Auftrag noch nicht verstanden.",
+      "en": "I have not understood the task yet.",
+      "tr": "Görevi henüz anlamadım."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Verstehen & Rückfragen",
+      "de": "Kannst du das bitte wiederholen?",
+      "en": "Could you please repeat that?",
+      "tr": "Lütfen tekrar eder misin?"
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Verstehen & Rückfragen",
+      "de": "Was bedeutet dieser Fachbegriff?",
+      "en": "What does this technical term mean?",
+      "tr": "Bu teknik terim ne anlama geliyor?"
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Verstehen & Rückfragen",
+      "de": "Kannst du mir das Gerät zeigen?",
+      "en": "Could you show me the equipment?",
+      "tr": "Cihazı bana gösterebilir misin?"
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Verstehen & Rückfragen",
+      "de": "Wer ist dafür zuständig?",
+      "en": "Who is responsible for that?",
+      "tr": "Bundan kim sorumlu?"
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Lage & Beobachtung",
+      "de": "Die Lage ist noch unklar.",
+      "en": "The situation is still unclear.",
+      "tr": "Durum henüz belirsiz."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Lage & Beobachtung",
+      "de": "Ich habe einen Schaden festgestellt.",
+      "en": "I have noticed damage.",
+      "tr": "Bir hasar tespit ettim."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Lage & Beobachtung",
+      "de": "Mir fehlen noch Informationen.",
+      "en": "I still need more information.",
+      "tr": "Henüz eksik bilgilerim var."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Lage & Beobachtung",
+      "de": "Das ist eine Beobachtung, keine bestätigte Information.",
+      "en": "This is an observation, not confirmed information.",
+      "tr": "Bu bir gözlem, doğrulanmış bilgi değil."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Lage & Beobachtung",
+      "de": "Der Wasserstand hat sich verändert.",
+      "en": "The water level has changed.",
+      "tr": "Su seviyesi değişti."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Team & Ausbildung",
+      "de": "Ich brauche eine Einweisung.",
+      "en": "I need an introduction to the equipment or task.",
+      "tr": "Bir bilgilendirmeye ihtiyacım var."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Team & Ausbildung",
+      "de": "Ich bin mit diesem Gerät noch nicht vertraut.",
+      "en": "I am not yet familiar with this equipment.",
+      "tr": "Bu cihaza henüz aşina değilim."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Team & Ausbildung",
+      "de": "Ich möchte die Aufgabe noch einmal üben.",
+      "en": "I would like to practise the task again.",
+      "tr": "Görevi bir kez daha çalışmak istiyorum."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Team & Ausbildung",
+      "de": "Ich bin mir nicht sicher.",
+      "en": "I am not sure.",
+      "tr": "Emin değilim."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Team & Ausbildung",
+      "de": "Vielen Dank für die Erklärung.",
+      "en": "Thank you for the explanation.",
+      "tr": "Açıklama için teşekkürler."
+    },
+    {
+      "mode": "Einsatzdeutsch",
+      "group": "Team & Ausbildung",
+      "de": "Wo finde ich die Anleitung?",
+      "en": "Where can I find the manual?",
+      "tr": "Kılavuzu nerede bulabilirim?"
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Sprachliche Verständigung",
+      "de": "Verstanden.",
+      "en": "Understood.",
+      "tr": "Anlaşıldı."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Sprachliche Verständigung",
+      "de": "Bitte wiederholen.",
+      "en": "Please repeat.",
+      "tr": "Lütfen tekrarlayın."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Sprachliche Verständigung",
+      "de": "Ich habe die Meldung nicht vollständig verstanden.",
+      "en": "I did not fully understand the message.",
+      "tr": "Mesajı tam olarak anlamadım."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Sprachliche Verständigung",
+      "de": "Die Verbindung ist schlecht.",
+      "en": "The connection is poor.",
+      "tr": "Bağlantı kötü."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Sprachliche Verständigung",
+      "de": "Ich habe eine Rückfrage.",
+      "en": "I have a follow-up question.",
+      "tr": "Bir sorum var."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Information & Rückmeldung",
+      "de": "Der Standort ist noch nicht bestätigt.",
+      "en": "The location is not yet confirmed.",
+      "tr": "Konum henüz doğrulanmadı."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Information & Rückmeldung",
+      "de": "Die Information ist noch nicht bestätigt.",
+      "en": "The information is not yet confirmed.",
+      "tr": "Bilgi henüz doğrulanmadı."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Information & Rückmeldung",
+      "de": "Die Meldung enthält zwei Beobachtungen.",
+      "en": "The message contains two observations.",
+      "tr": "Mesaj iki gözlem içeriyor."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Information & Rückmeldung",
+      "de": "Es liegen keine weiteren Informationen vor.",
+      "en": "No further information is available.",
+      "tr": "Başka bilgi mevcut değil."
+    },
+    {
+      "mode": "Funksprache",
+      "group": "Information & Rückmeldung",
+      "de": "Ich habe die Rückmeldung erhalten.",
+      "en": "I have received the report.",
+      "tr": "Geri bildirimi aldım."
+    }
+  ],
+  "academy": [
+    {
+      "id": "basic",
+      "level": "A2–B1",
+      "title": "Grundlagen verstehen",
+      "desc": "Geräte benennen, einfache Sätze verstehen und Rückfragen stellen.",
+      "lessons": [
+        {
+          "title": "Geräte benennen",
+          "kind": "words",
+          "terms": [
+            "Motorsäge",
+            "Stromerzeuger",
+            "Steckleiter",
+            "Schlagbohrmaschine",
+            "Hebekissen",
+            "Brechstange",
+            "Rettungsweste",
+            "Sandsack"
+          ]
+        },
+        {
+          "title": "Einfache Fachsätze ergänzen",
+          "kind": "cloze",
+          "ids": [
+            "c00",
+            "c01",
+            "c02",
+            "c03",
+            "c04",
+            "c05",
+            "c06",
+            "c07"
+          ]
+        },
+        {
+          "title": "Im Ausbildungsdienst nachfragen",
+          "kind": "dialog",
+          "id": "practice"
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "level": "B1–B2",
+      "title": "Im Team kommunizieren",
+      "desc": "Aufträge klären, Material beschreiben und Informationen weitergeben.",
+      "lessons": [
+        {
+          "title": "Auftrag und Rückmeldung",
+          "kind": "words",
+          "terms": [
+            "Auftrag",
+            "Rückmeldung",
+            "Meldung",
+            "Rückfrage",
+            "Ansprechpartner",
+            "Gerätefach",
+            "Materialausgabe",
+            "Übergabe"
+          ]
+        },
+        {
+          "title": "Fachsätze bilden",
+          "kind": "sentence",
+          "ids": [
+            "s04",
+            "s05",
+            "s06",
+            "s07",
+            "s08",
+            "s09",
+            "s10",
+            "s11"
+          ]
+        },
+        {
+          "title": "Informationen übergeben",
+          "kind": "dialog",
+          "id": "handover"
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "level": "B2–C1",
+      "title": "Fachsprache vertiefen",
+      "desc": "Unklarheiten, Dokumentation und differenzierte Kommunikation trainieren.",
+      "lessons": [
+        {
+          "title": "Dokumentation und Informationsqualität",
+          "kind": "words",
+          "terms": [
+            "Informationsstand",
+            "Wortlaut",
+            "Missverständnis",
+            "Verständnisfrage",
+            "Bestandsabgleich",
+            "Zustandsbeschreibung",
+            "Informationsquelle",
+            "Übergabeprotokoll"
+          ]
+        },
+        {
+          "title": "Dokumentation verstehen",
+          "kind": "dialog",
+          "id": "documentation"
+        },
+        {
+          "title": "Beobachtung und Vermutung unterscheiden",
+          "kind": "dialog",
+          "id": "observation"
+        }
+      ]
+    }
+  ]
+}
