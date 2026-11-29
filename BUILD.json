@@ -1,10 +1,10 @@
 {
-  "version": "v164",
-  "build": "v164-knot-preview",
-  "base": "v162",
+  "version": "v165",
+  "build": "v165-knot-covers",
+  "base": "v164",
   "type": "Testbuild, Prototyp",
-  "date": "2026-11-27",
-  "cache": "bereit-v164-knot-preview",
-  "supersedes": "v163",
+  "date": "2026-11-28",
+  "cache": "bereit-v165-knot-covers",
+  "supersedes": "v164",
   "funkrufnamen": "Historische Referenz (Stand 19.08.2024), Foto-Transkription, nicht fachlich gegengeprüft; Daten: data/funkrufnamen-ofra.json"
 }
