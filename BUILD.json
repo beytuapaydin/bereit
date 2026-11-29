@@ -1,10 +1,10 @@
 {
-  "version": "v172",
-  "build": "v172-language-academy",
-  "base": "v171",
+  "version": "v179",
+  "build": "v179-mensch-belastung",
+  "base": "v178",
   "type": "Testbuild, Prototyp",
   "date": "2026-11-29",
-  "cache": "bereit-v172-language-academy",
-  "supersedes": "v171",
+  "cache": "bereit-v179-mensch-belastung",
+  "supersedes": "v178",
   "funkrufnamen": "Historische Referenz (Stand 19.08.2024), Foto-Transkription, nicht fachlich gegengeprüft; Daten: data/funkrufnamen-ofra.json"
 }

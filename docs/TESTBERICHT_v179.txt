@@ -1,0 +1,407 @@
+v179 test report
+Chromium DOM smoke tests, mocked storage, 320/390/430px, dark/light.
+Human: 207 PASS; Field: 81 PASS; Connect: 114 PASS; total 402 checks.
+Node syntax check PASS. No physical device/PWA/actual phone calls tested.
+
+PASS 320 seven modules
+PASS 320 human status
+PASS 320 eight cards
+PASS 320 hub width
+PASS 320 factors lessons
+PASS 320 factors sources
+PASS 320 factors width
+PASS 320 stress lessons
+PASS 320 stress sources
+PASS 320 stress width
+PASS 320 fatigue lessons
+PASS 320 fatigue sources
+PASS 320 fatigue width
+PASS 320 mental lessons
+PASS 320 mental sources
+PASS 320 mental width
+PASS 320 team lessons
+PASS 320 team sources
+PASS 320 team width
+PASS 320 after lessons
+PASS 320 after sources
+PASS 320 after width
+PASS 320 three reflection prompts
+PASS 320 no sensitive inputs
+PASS 320 112
+PASS 320 116123
+PASS 320 116117
+PASS 320 help width
+PASS 320 four cases
+PASS 320 case 0 option 0 locked
+PASS 320 case 0 option 0 feedback
+PASS 320 case width
+PASS 320 case 0 option 1 locked
+PASS 320 case 0 option 1 feedback
+PASS 320 case width
+PASS 320 case 0 option 2 locked
+PASS 320 case 0 option 2 feedback
+PASS 320 case width
+PASS 320 case 1 option 0 locked
+PASS 320 case 1 option 0 feedback
+PASS 320 case width
+PASS 320 case 1 option 1 locked
+PASS 320 case 1 option 1 feedback
+PASS 320 case width
+PASS 320 case 1 option 2 locked
+PASS 320 case 1 option 2 feedback
+PASS 320 case width
+PASS 320 case 2 option 0 locked
+PASS 320 case 2 option 0 feedback
+PASS 320 case width
+PASS 320 case 2 option 1 locked
+PASS 320 case 2 option 1 feedback
+PASS 320 case width
+PASS 320 case 2 option 2 locked
+PASS 320 case 2 option 2 feedback
+PASS 320 case width
+PASS 320 case 3 option 0 locked
+PASS 320 case 3 option 0 feedback
+PASS 320 case width
+PASS 320 case 3 option 1 locked
+PASS 320 case 3 option 1 feedback
+PASS 320 case width
+PASS 320 case 3 option 2 locked
+PASS 320 case 3 option 2 feedback
+PASS 320 case width
+PASS 320 seven source links
+PASS 320 no localStorage changes
+PASS 320 return to network
+PASS 320 no JS errors
+PASS 390 seven modules
+PASS 390 human status
+PASS 390 eight cards
+PASS 390 hub width
+PASS 390 factors lessons
+PASS 390 factors sources
+PASS 390 factors width
+PASS 390 stress lessons
+PASS 390 stress sources
+PASS 390 stress width
+PASS 390 fatigue lessons
+PASS 390 fatigue sources
+PASS 390 fatigue width
+PASS 390 mental lessons
+PASS 390 mental sources
+PASS 390 mental width
+PASS 390 team lessons
+PASS 390 team sources
+PASS 390 team width
+PASS 390 after lessons
+PASS 390 after sources
+PASS 390 after width
+PASS 390 three reflection prompts
+PASS 390 no sensitive inputs
+PASS 390 112
+PASS 390 116123
+PASS 390 116117
+PASS 390 help width
+PASS 390 four cases
+PASS 390 case 0 option 0 locked
+PASS 390 case 0 option 0 feedback
+PASS 390 case width
+PASS 390 case 0 option 1 locked
+PASS 390 case 0 option 1 feedback
+PASS 390 case width
+PASS 390 case 0 option 2 locked
+PASS 390 case 0 option 2 feedback
+PASS 390 case width
+PASS 390 case 1 option 0 locked
+PASS 390 case 1 option 0 feedback
+PASS 390 case width
+PASS 390 case 1 option 1 locked
+PASS 390 case 1 option 1 feedback
+PASS 390 case width
+PASS 390 case 1 option 2 locked
+PASS 390 case 1 option 2 feedback
+PASS 390 case width
+PASS 390 case 2 option 0 locked
+PASS 390 case 2 option 0 feedback
+PASS 390 case width
+PASS 390 case 2 option 1 locked
+PASS 390 case 2 option 1 feedback
+PASS 390 case width
+PASS 390 case 2 option 2 locked
+PASS 390 case 2 option 2 feedback
+PASS 390 case width
+PASS 390 case 3 option 0 locked
+PASS 390 case 3 option 0 feedback
+PASS 390 case width
+PASS 390 case 3 option 1 locked
+PASS 390 case 3 option 1 feedback
+PASS 390 case width
+PASS 390 case 3 option 2 locked
+PASS 390 case 3 option 2 feedback
+PASS 390 case width
+PASS 390 seven source links
+PASS 390 no localStorage changes
+PASS 390 return to network
+PASS 390 no JS errors
+PASS 430 seven modules
+PASS 430 human status
+PASS 430 eight cards
+PASS 430 hub width
+PASS 430 factors lessons
+PASS 430 factors sources
+PASS 430 factors width
+PASS 430 stress lessons
+PASS 430 stress sources
+PASS 430 stress width
+PASS 430 fatigue lessons
+PASS 430 fatigue sources
+PASS 430 fatigue width
+PASS 430 mental lessons
+PASS 430 mental sources
+PASS 430 mental width
+PASS 430 team lessons
+PASS 430 team sources
+PASS 430 team width
+PASS 430 after lessons
+PASS 430 after sources
+PASS 430 after width
+PASS 430 three reflection prompts
+PASS 430 no sensitive inputs
+PASS 430 112
+PASS 430 116123
+PASS 430 116117
+PASS 430 help width
+PASS 430 four cases
+PASS 430 case 0 option 0 locked
+PASS 430 case 0 option 0 feedback
+PASS 430 case width
+PASS 430 case 0 option 1 locked
+PASS 430 case 0 option 1 feedback
+PASS 430 case width
+PASS 430 case 0 option 2 locked
+PASS 430 case 0 option 2 feedback
+PASS 430 case width
+PASS 430 case 1 option 0 locked
+PASS 430 case 1 option 0 feedback
+PASS 430 case width
+PASS 430 case 1 option 1 locked
+PASS 430 case 1 option 1 feedback
+PASS 430 case width
+PASS 430 case 1 option 2 locked
+PASS 430 case 1 option 2 feedback
+PASS 430 case width
+PASS 430 case 2 option 0 locked
+PASS 430 case 2 option 0 feedback
+PASS 430 case width
+PASS 430 case 2 option 1 locked
+PASS 430 case 2 option 1 feedback
+PASS 430 case width
+PASS 430 case 2 option 2 locked
+PASS 430 case 2 option 2 feedback
+PASS 430 case width
+PASS 430 case 3 option 0 locked
+PASS 430 case 3 option 0 feedback
+PASS 430 case width
+PASS 430 case 3 option 1 locked
+PASS 430 case 3 option 1 feedback
+PASS 430 case width
+PASS 430 case 3 option 2 locked
+PASS 430 case 3 option 2 feedback
+PASS 430 case width
+PASS 430 seven source links
+PASS 430 no localStorage changes
+PASS 430 return to network
+PASS 430 no JS errors
+PASS 320 seven modules
+PASS 320 field status
+PASS 320 six entry points
+PASS 320 hub width
+PASS 320 nine source records
+PASS 320 nine source links
+PASS 320 catalog width
+PASS 320 search
+PASS 320 favorite
+PASS 320 category
+PASS 320 empty
+PASS 320 favorites list
+PASS 320 favorite reopen
+PASS 320 favorite remove
+PASS 320 four internal resources
+PASS 320 devices route
+PASS 320 manuals honest empty state
+PASS 320 pdf empty
+PASS 320 pdf width
+PASS 320 invalid file rejected
+PASS 320 local blob stored
+PASS 320 not verified
+PASS 320 PDF survives module reopen
+PASS 320 download blob bytes exact (mock)
+PASS 320 delete
+PASS 320 version transparency
+PASS 320 no JS errors
+PASS 390 seven modules
+PASS 390 field status
+PASS 390 six entry points
+PASS 390 hub width
+PASS 390 nine source records
+PASS 390 nine source links
+PASS 390 catalog width
+PASS 390 search
+PASS 390 favorite
+PASS 390 category
+PASS 390 empty
+PASS 390 favorites list
+PASS 390 favorite reopen
+PASS 390 favorite remove
+PASS 390 four internal resources
+PASS 390 devices route
+PASS 390 manuals honest empty state
+PASS 390 pdf empty
+PASS 390 pdf width
+PASS 390 invalid file rejected
+PASS 390 local blob stored
+PASS 390 not verified
+PASS 390 PDF survives module reopen
+PASS 390 download blob bytes exact (mock)
+PASS 390 delete
+PASS 390 version transparency
+PASS 390 no JS errors
+PASS 430 seven modules
+PASS 430 field status
+PASS 430 six entry points
+PASS 430 hub width
+PASS 430 nine source records
+PASS 430 nine source links
+PASS 430 catalog width
+PASS 430 search
+PASS 430 favorite
+PASS 430 category
+PASS 430 empty
+PASS 430 favorites list
+PASS 430 favorite reopen
+PASS 430 favorite remove
+PASS 430 four internal resources
+PASS 430 devices route
+PASS 430 manuals honest empty state
+PASS 430 pdf empty
+PASS 430 pdf width
+PASS 430 invalid file rejected
+PASS 430 local blob stored
+PASS 430 not verified
+PASS 430 PDF survives module reopen
+PASS 430 download blob bytes exact (mock)
+PASS 430 delete
+PASS 430 version transparency
+PASS 430 no JS errors
+PASS 320 seven modules
+PASS 320 status
+PASS 320 six entry points
+PASS 320 hub width
+PASS 320 six profiles
+PASS 320 six links
+PASS 320 profile width
+PASS 320 search country
+PASS 320 type filter
+PASS 320 empty state
+PASS 320 ten terms
+PASS 320 Turkish search
+PASS 320 English search
+PASS 320 terms width
+PASS 320 language link
+PASS 320 locked answer 0
+PASS 320 feedback 0
+PASS 320 quiz width 0
+PASS 320 locked answer 1
+PASS 320 feedback 1
+PASS 320 quiz width 1
+PASS 320 locked answer 2
+PASS 320 feedback 2
+PASS 320 quiz width 2
+PASS 320 locked answer 3
+PASS 320 feedback 3
+PASS 320 quiz width 3
+PASS 320 correct result
+PASS 320 restart
+PASS 320 five checklist items
+PASS 320 check count
+PASS 320 reset
+PASS 320 sim link
+PASS 320 memory link
+PASS 320 prevent link
+PASS 320 four reference links
+PASS 320 sources width
+PASS 320 no JS errors
+PASS 390 seven modules
+PASS 390 status
+PASS 390 six entry points
+PASS 390 hub width
+PASS 390 six profiles
+PASS 390 six links
+PASS 390 profile width
+PASS 390 search country
+PASS 390 type filter
+PASS 390 empty state
+PASS 390 ten terms
+PASS 390 Turkish search
+PASS 390 English search
+PASS 390 terms width
+PASS 390 language link
+PASS 390 locked answer 0
+PASS 390 feedback 0
+PASS 390 quiz width 0
+PASS 390 locked answer 1
+PASS 390 feedback 1
+PASS 390 quiz width 1
+PASS 390 locked answer 2
+PASS 390 feedback 2
+PASS 390 quiz width 2
+PASS 390 locked answer 3
+PASS 390 feedback 3
+PASS 390 quiz width 3
+PASS 390 correct result
+PASS 390 restart
+PASS 390 five checklist items
+PASS 390 check count
+PASS 390 reset
+PASS 390 sim link
+PASS 390 memory link
+PASS 390 prevent link
+PASS 390 four reference links
+PASS 390 sources width
+PASS 390 no JS errors
+PASS 430 seven modules
+PASS 430 status
+PASS 430 six entry points
+PASS 430 hub width
+PASS 430 six profiles
+PASS 430 six links
+PASS 430 profile width
+PASS 430 search country
+PASS 430 type filter
+PASS 430 empty state
+PASS 430 ten terms
+PASS 430 Turkish search
+PASS 430 English search
+PASS 430 terms width
+PASS 430 language link
+PASS 430 locked answer 0
+PASS 430 feedback 0
+PASS 430 quiz width 0
+PASS 430 locked answer 1
+PASS 430 feedback 1
+PASS 430 quiz width 1
+PASS 430 locked answer 2
+PASS 430 feedback 2
+PASS 430 quiz width 2
+PASS 430 locked answer 3
+PASS 430 feedback 3
+PASS 430 quiz width 3
+PASS 430 correct result
+PASS 430 restart
+PASS 430 five checklist items
+PASS 430 check count
+PASS 430 reset
+PASS 430 sim link
+PASS 430 memory link
+PASS 430 prevent link
+PASS 430 four reference links
+PASS 430 sources width
+PASS 430 no JS errors
